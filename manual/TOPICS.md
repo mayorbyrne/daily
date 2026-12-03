@@ -1,0 +1,67 @@
+# Topic queue
+
+The nightly job takes the first unchecked item. Reorder, add, or delete freely.
+
+## Home
+- [x] Preventing and thawing frozen pipes (`home/frozen-pipes`)
+- [ ] Find and use your main water, gas, and electrical shutoffs
+- [ ] Reset a tripped breaker or GFCI outlet (and when not to)
+- [ ] Fix a running toilet (flapper, fill valve, chain)
+- [ ] Unclog a drain without chemicals
+- [ ] Fix a dripping faucet (cartridge vs compression)
+- [ ] Patch small and medium drywall holes
+- [ ] Change an HVAC filter and basic furnace troubleshooting
+- [ ] Clean gutters and check downspouts
+- [ ] Caulk a tub or shower properly
+- [ ] Carbon monoxide: detectors, symptoms, what to do
+- [ ] Prepare for a multi-day power outage
+- [ ] Tornado safety and a home shelter plan
+- [ ] Flush and maintain a tank water heater
+
+## Car
+- [ ] Jump-start a car safely
+- [ ] Change a flat tire
+- [ ] Check and top off fluids (oil, coolant, washer, brake)
+- [ ] Read tire sidewall codes and set correct pressure
+- [ ] What dashboard warning lights mean and how urgent they are
+- [ ] Winter car emergency kit
+
+## Food
+- [ ] Safe food temperatures and the danger zone
+- [ ] How long food lasts in the fridge and freezer
+- [ ] Food safety during and after a power outage
+- [ ] Season and maintain cast iron
+- [ ] Basic bread from flour, water, salt, yeast
+- [ ] Water-bath canning basics (high-acid foods only)
+- [ ] Cook dried beans and rice without a recipe
+
+## First aid & health
+- [ ] Hands-only CPR and recognizing cardiac arrest
+- [ ] Choking: adults, children, infants
+- [ ] Burns: degrees and first aid
+- [ ] Stop serious bleeding (pressure, packing, tourniquet)
+- [ ] Hypothermia and frostbite: signs and response
+- [ ] Heat exhaustion vs heat stroke
+- [ ] Build a home first-aid kit
+- [ ] Stroke signs (BE FAST) and what to do
+
+## Money & paperwork
+- [ ] Read a credit report and dispute an error
+- [ ] Freeze your credit at all three bureaus
+- [ ] What documents to keep and for how long
+- [ ] How compound interest and APR actually work
+- [ ] Build a simple monthly budget
+
+## Tools & skills
+- [ ] Choose the right screw, nail, or anchor
+- [ ] Use a multimeter: voltage, continuity, resistance
+- [ ] Sharpen a kitchen knife on a whetstone
+- [ ] Basic knots: bowline, taut-line, clove hitch, trucker's hitch
+- [ ] Back up your files with the 3-2-1 rule
+- [ ] Spot common phishing and scam patterns
+
+## Outdoors & garden
+- [ ] Middle Tennessee planting calendar
+- [ ] Start a compost pile
+- [ ] Identify poison ivy, oak, and sumac
+- [ ] Purify water in an emergency

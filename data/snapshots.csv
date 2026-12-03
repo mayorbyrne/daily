@@ -1,0 +1,20 @@
+captured_on,as_of,category,item,value,unit,region,source_url,notes
+2026-12-02,2026-12-02,gas,regular_us_avg,3.4961,usd_per_gal,US,https://gasprices.aaa.com/?state=TN,
+2026-12-02,2026-12-02,gas,regular_tn_avg,3.1812,usd_per_gal,TN,https://gasprices.aaa.com/?state=TN,
+2026-12-02,2026-12-02,gas,regular_nashville,3.1500,usd_per_gal,Nashville_metro,https://gasprices.aaa.com/?state=TN,
+2026-12-02,2026-12-02,gas,diesel_nashville,5.3817,usd_per_gal,Nashville_metro,https://gasprices.aaa.com/?state=TN,
+2026-12-02,2026-10,grocery,eggs_grade_a_large_doz,2.320,usd_per_dozen,US,https://www.bls.gov/regions/mid-atlantic/data/averageretailfoodandenergyprices_usandsouth_table.htm,BLS average price Oct 2026
+2026-12-02,2026-10,grocery,eggs_grade_a_large_doz,2.372,usd_per_dozen,South,https://www.bls.gov/regions/mid-atlantic/data/averageretailfoodandenergyprices_usandsouth_table.htm,BLS average price Oct 2026
+2026-12-02,2026-10,grocery,milk_whole_gal,4.101,usd_per_gal,US,https://www.bls.gov/regions/mid-atlantic/data/averageretailfoodandenergyprices_usandsouth_table.htm,BLS average price Oct 2026
+2026-12-02,2026-10,grocery,milk_whole_gal,3.927,usd_per_gal,South,https://www.bls.gov/regions/mid-atlantic/data/averageretailfoodandenergyprices_usandsouth_table.htm,BLS average price Oct 2026
+2026-12-02,2026-10,grocery,bread_white_lb,1.861,usd_per_lb,US,https://www.bls.gov/regions/mid-atlantic/data/averageretailfoodandenergyprices_usandsouth_table.htm,BLS average price Oct 2026
+2026-12-02,2026-10,grocery,bread_white_lb,1.742,usd_per_lb,South,https://www.bls.gov/regions/mid-atlantic/data/averageretailfoodandenergyprices_usandsouth_table.htm,BLS average price Oct 2026
+2026-12-02,2026-10,grocery,ground_beef_100pct_lb,6.755,usd_per_lb,US,https://www.bls.gov/regions/mid-atlantic/data/averageretailfoodandenergyprices_usandsouth_table.htm,BLS average price Oct 2026
+2026-12-02,2026-10,grocery,ground_beef_100pct_lb,6.320,usd_per_lb,South,https://www.bls.gov/regions/mid-atlantic/data/averageretailfoodandenergyprices_usandsouth_table.htm,BLS average price Oct 2026
+2026-12-02,2026-11-25,mortgage,fixed_30yr,7.21,pct,US,https://www.freddiemac.com/pmms,Freddie Mac PMMS
+2026-12-02,2026-11-25,mortgage,fixed_15yr,6.54,pct,US,https://www.freddiemac.com/pmms,Freddie Mac PMMS
+2026-12-02,2026-11-30,market,sp500_close,7344.73,index_pts,US,https://fred.stlouisfed.org/series/SP500,
+2026-12-02,2026-12-01,market,btc_usd,59737.36,usd,US,https://fred.stlouisfed.org/series/CBBTCUSD,Coinbase daily
+2026-12-02,2026-11-23,market,usd_per_eur,1.0894,usd_per_eur,US,https://fred.stlouisfed.org/series/DEXUSEU,
+2026-12-02,2026-12-02,weather,fcst_tonight_low,41,degF,Hendersonville_TN,https://forecast.weather.gov/MapClick.php?lat=36.3048&lon=-86.62&FcstType=text,"NWS 6:41pm CST: mostly cloudy, light SE wind"
+2026-12-02,2026-12-03,weather,fcst_next_high,66,degF,Hendersonville_TN,https://forecast.weather.gov/MapClick.php?lat=36.3048&lon=-86.62&FcstType=text,"increasing clouds; Thu night showers/possible t-storm 90%, 0.25-0.5 in"
