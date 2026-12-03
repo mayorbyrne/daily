@@ -1,6 +1,6 @@
 # daily
 
-A repo that grows by one day at a time. Two things accumulate here:
+A repo that grows by one day at a time. Three things accumulate here:
 
 1. **Snapshots** (`data/`): a long-running record of prices and conditions that are hard
    to reconstruct later. Gas, groceries, mortgage rates, a few markets, and local
@@ -8,6 +8,8 @@ A repo that grows by one day at a time. Two things accumulate here:
 2. **The manual** (`manual/`): a plain-text reference library of practical how-to pages
    (home, car, food, first aid, money, tools). One new page per day, meant to be
    useful offline and without any AI.
+3. **Morning prayer** (`prayer/`): a short daily prayer guide following the F260
+   Bible reading plan (CSB), written each morning around 5am Central.
 
 Everything is plain text: CSV and Markdown. No build step, no dependencies. Open
 it in any editor, grep it, or load the CSV into a spreadsheet.
@@ -23,8 +25,12 @@ manual/
   README.md         index of every page, grouped by section
   TOPICS.md         queue of upcoming topics (checked off as written)
   <section>/<slug>.md
+prayer/
+  README.md         what the prayer guides are and their format
+  YYYY/MM/YYYY-MM-DD.md  one guide per morning
 rollups/YYYY-MM.md  monthly summary: min/max/change for each series, pages written
-ROUTINE.md          the exact steps the nightly job follows
+ROUTINE.md          the exact steps the nightly job follows (the morning prayer
+                    task is separate; see prayer/README.md)
 ```
 
 ## Reading the data
