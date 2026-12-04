@@ -4,7 +4,7 @@ The nightly job takes the first unchecked item. Reorder, add, or delete freely.
 
 ## Home
 - [x] Preventing and thawing frozen pipes (`home/frozen-pipes`)
-- [ ] Find and use your main water, gas, and electrical shutoffs
+- [x] Find and use your main water, gas, and electrical shutoffs (`home/utility-shutoffs`)
 - [ ] Reset a tripped breaker or GFCI outlet (and when not to)
 - [ ] Fix a running toilet (flapper, fill valve, chain)
 - [ ] Unclog a drain without chemicals

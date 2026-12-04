@@ -18,3 +18,14 @@ captured_on,as_of,category,item,value,unit,region,source_url,notes
 2026-12-02,2026-11-23,market,usd_per_eur,1.0894,usd_per_eur,US,https://fred.stlouisfed.org/series/DEXUSEU,
 2026-12-02,2026-12-02,weather,fcst_tonight_low,41,degF,Hendersonville_TN,https://forecast.weather.gov/MapClick.php?lat=36.3048&lon=-86.62&FcstType=text,"NWS 6:41pm CST: mostly cloudy, light SE wind"
 2026-12-02,2026-12-03,weather,fcst_next_high,66,degF,Hendersonville_TN,https://forecast.weather.gov/MapClick.php?lat=36.3048&lon=-86.62&FcstType=text,"increasing clouds; Thu night showers/possible t-storm 90%, 0.25-0.5 in"
+2026-12-03,2026-12-03,gas,regular_us_avg,3.5028,usd_per_gal,US,https://gasprices.aaa.com/?state=TN,
+2026-12-03,2026-12-03,gas,regular_tn_avg,3.1946,usd_per_gal,TN,https://gasprices.aaa.com/?state=TN,
+2026-12-03,2026-12-03,gas,regular_nashville,3.1810,usd_per_gal,Nashville_metro,https://gasprices.aaa.com/?state=TN,
+2026-12-03,2026-12-03,gas,diesel_nashville,5.3544,usd_per_gal,Nashville_metro,https://gasprices.aaa.com/?state=TN,
+2026-12-03,2026-12-03,mortgage,fixed_30yr,7.21,pct,US,https://www.freddiemac.com/pmms,Freddie Mac PMMS
+2026-12-03,2026-12-03,mortgage,fixed_15yr,6.50,pct,US,https://www.freddiemac.com/pmms,Freddie Mac PMMS
+2026-12-03,2026-12-02,market,sp500_close,7401.26,index_pts,US,https://fred.stlouisfed.org/series/SP500,
+2026-12-03,2026-12-02,market,btc_usd,59279.06,usd,US,https://fred.stlouisfed.org/series/CBBTCUSD,Coinbase daily
+2026-12-03,2026-12-03,weather,obs_high,64,degF,Nashville_BNA,https://forecast.weather.gov/product.php?site=OHX&issuedby=BNA&product=CLI,"CLI issued 6:21 PM CST Dec 3 (preliminary, same-day); at 2:04 PM"
+2026-12-03,2026-12-03,weather,obs_low,42,degF,Nashville_BNA,https://forecast.weather.gov/product.php?site=OHX&issuedby=BNA&product=CLI,"CLI issued 6:21 PM CST Dec 3 (preliminary, same-day); at 4:04 AM"
+2026-12-03,2026-12-03,weather,obs_precip_in,0,in,Nashville_BNA,https://forecast.weather.gov/product.php?site=OHX&issuedby=BNA&product=CLI,"trace (T) reported; recorded as 0. CLI issued 6:21 PM CST Dec 3 (preliminary)"
