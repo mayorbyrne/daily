@@ -5,6 +5,7 @@ Practical how-to pages, one added per day. Grouped by section; newest last withi
 ## Home
 - [Preventing and thawing frozen pipes](home/frozen-pipes.md)
 - [Find and use your main water, gas, and electrical shutoffs](home/utility-shutoffs.md)
+- [Reset a tripped breaker or GFCI outlet (and when not to)](home/breaker-gfci-reset.md)
 
 ## Car
 
