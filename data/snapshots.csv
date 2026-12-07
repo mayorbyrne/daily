@@ -40,3 +40,5 @@ captured_on,as_of,category,item,value,unit,region,source_url,notes
 2026-12-05,2026-12-04,market,btc_usd,43877.55,usd,US,https://fred.stlouisfed.org/data/CBBTCUSD,Coinbase daily (FRED updated 2026-12-04 7:05 PM CST)
 2026-12-05,2026-12-05,weather,fcst_tonight_low,57,degF,Hendersonville_TN,https://forecast.weather.gov/MapClick.php?lat=36.3103&lon=-86.6063&lg=english&FcstType=text,"NWS 6:56pm CST (point 36.32N 86.61W): showers likely, possible t-storm after 5am"
 2026-12-05,2026-12-06,weather,fcst_next_high,72,degF,Hendersonville_TN,https://forecast.weather.gov/MapClick.php?lat=36.3103&lon=-86.6063&lg=english&FcstType=text,"showers/possible t-storm before 3pm, some could be severe; flood watch Sumner Co 6am Sun-midnight"
+2026-12-06,2026-12-06,weather,fcst_tonight_low,40,degF,Hendersonville_TN,https://forecast.weather.gov/MapClick.php?lat=36.3&lon=-86.61,"NWS 6:21pm CST (point 36.29N 86.61W): increasing clouds; no hazards"
+2026-12-06,2026-12-07,weather,fcst_next_high,50,degF,Hendersonville_TN,https://forecast.weather.gov/MapClick.php?lat=36.3&lon=-86.61,"mostly cloudy, then gradually becoming sunny"

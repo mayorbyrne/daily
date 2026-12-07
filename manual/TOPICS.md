@@ -13,7 +13,7 @@ The nightly job takes the first unchecked item. Reorder, add, or delete freely.
 - [ ] Change an HVAC filter and basic furnace troubleshooting
 - [ ] Clean gutters and check downspouts
 - [ ] Caulk a tub or shower properly
-- [ ] Carbon monoxide: detectors, symptoms, what to do
+- [x] Carbon monoxide: detectors, symptoms, what to do (`home/carbon-monoxide`)
 - [ ] Prepare for a multi-day power outage
 - [ ] Tornado safety and a home shelter plan
 - [ ] Flush and maintain a tank water heater

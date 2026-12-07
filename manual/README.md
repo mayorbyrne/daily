@@ -7,6 +7,7 @@ Practical how-to pages, one added per day. Grouped by section; newest last withi
 - [Find and use your main water, gas, and electrical shutoffs](home/utility-shutoffs.md)
 - [Reset a tripped breaker or GFCI outlet (and when not to)](home/breaker-gfci-reset.md)
 - [Fix a running toilet (flapper, fill valve, chain)](home/running-toilet.md)
+- [Carbon monoxide: detectors, symptoms, what to do](home/carbon-monoxide.md)
 
 ## Car
 
