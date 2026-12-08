@@ -14,7 +14,7 @@ The nightly job takes the first unchecked item. Reorder, add, or delete freely.
 - [ ] Clean gutters and check downspouts
 - [ ] Caulk a tub or shower properly
 - [x] Carbon monoxide: detectors, symptoms, what to do (`home/carbon-monoxide`)
-- [ ] Prepare for a multi-day power outage
+- [x] Prepare for a multi-day power outage (`home/power-outage`)
 - [ ] Tornado safety and a home shelter plan
 - [ ] Flush and maintain a tank water heater
 
