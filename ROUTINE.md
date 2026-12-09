@@ -19,7 +19,10 @@ For each series in `data/SOURCES.md`:
    For the BNA climate report, use the final report (issued the next morning) where one exists.
    Skip a precipitation value shown as `MM` (missing). A trailing `R` means a record: drop
    the `R` from the value and note it.
-1b. For anything the fetch file doesn't cover (AAA gas: AAA blocks GitHub's servers), open
+1b. Gas: weekly EIA/BLS gas series are in the fetch file. For the AAA series, use
+   `data/raw/latest/aaa_newsroom_tn.txt` (the newest AAA Tennessee release, usually Monday) when
+   its date is newer than the last row; AAA's price page blocks GitHub's servers.
+   For anything still not covered, open
    the listed source page directly (WebFetch). Fall back to a web search only if the
    page fails, and only accept a value that has an explicit date on it.
 2. Read the value and the date the source says it applies to (`as_of`).
