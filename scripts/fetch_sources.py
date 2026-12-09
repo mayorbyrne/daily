@@ -223,27 +223,36 @@ def eia():
 
 def aaa_newsroom():
     """AAA Tennessee weekly release (Mondays): TN and metro averages."""
-    url = "https://newsroom.acg.aaa.com/"
-    try:
-        status, text = get(url, ua=UA_BROWSER, accept="text/html")
+    base = "https://newsroom.acg.aaa.com"
+    tried = []
+    for url in [base + "/?s=tn+gas+prices", base + "/", base + "/feed/"]:
+        try:
+            status, text = get(url, ua=UA_BROWSER, accept="text/html,application/xml")
+        except Exception as e:
+            tried.append({"url": url, "error": repr(e)})
+            continue
         links = []
-        for href in re.findall(r'href="(https://newsroom\.acg\.aaa\.com/tn-gas-prices[^"#]*)"', text):
+        for href in re.findall(r'(?:href="|<link>)((?:https?://newsroom\.acg\.aaa\.com)?/tn-gas-prices[^"<#?]*)', text):
+            href = href if href.startswith("http") else base + href
             if href not in links:
                 links.append(href)
+        tried.append({"url": url, "http": status, "links_found": len(links)})
         if not links:
-            return {"ok": False, "url": url, "http": status,
-                    "error": "no tn-gas-prices link on newsroom home page"}
-        lurl = links[0]
-        _, page = get(lurl, ua=UA_BROWSER, accept="text/html")
+            continue
+        _, page = get(links[0], ua=UA_BROWSER, accept="text/html")
         plain = html_to_text(page)
         save("aaa_newsroom_tn.txt", plain)
         m = re.search(r"([A-Z][a-z]+\.? \d{1,2}, \d{4})", plain)
-        return {"ok": True, "url": lurl, "other_links": links[1:5],
-                "date_text": m.group(1) if m else None,
+        return {"ok": True, "url": links[0], "found_via": url, "other_links": links[1:5],
+                "date_text": m.group(1) if m else None, "tried": tried,
                 "note": "release text in data/raw/latest/aaa_newsroom_tn.txt"}
-    except Exception as e:
-        return {"ok": False, "url": url, "error": repr(e)}
-
+    try:
+        _, home = get(base + "/", ua=UA_BROWSER, accept="text/html")
+        save("aaa_newsroom_home_debug.txt", html_to_text(home)[:4000] + "\n\nHREFS:\n" +
+             "\n".join(sorted(set(re.findall(r'href="([^"]+)"', home)))[:300]))
+    except Exception:
+        pass
+    return {"ok": False, "error": "no tn-gas-prices link found", "tried": tried}
 
 def main():
     os.makedirs(RAW, exist_ok=True)
