@@ -9,6 +9,9 @@ result: search snippets are often stale. Record the `as_of` date the source show
 | `regular_tn_avg` | gas | TN | usd_per_gal | https://gasprices.aaa.com/?state=TN | daily |
 | `regular_nashville` | gas | Nashville_metro | usd_per_gal | https://gasprices.aaa.com/?state=TN | daily |
 | `diesel_nashville` | gas | Nashville_metro | usd_per_gal | https://gasprices.aaa.com/?state=TN | daily |
+| `regular_weekly` | gas | US, PADD2_Midwest | usd_per_gal | EIA weekly retail (automated fetch; `EMM_EPMR_PTE_NUS_DPG`, `EMM_EPMR_PTE_R20_DPG`); FRED `GASREGW` backup for US | weekly (Mon) |
+| `diesel_weekly` | gas | US, PADD2_Midwest | usd_per_gal | EIA weekly retail (automated fetch; `EMD_EPD2D_PTE_NUS_DPG`, `EMD_EPD2D_PTE_R20_DPG`); FRED `GASDESW` backup for US | weekly (Mon) |
+| `gasoline_regular_bls` | gas | US, South | usd_per_gal | BLS average price (automated fetch; `APU000074714`, `APU030074714`) | monthly (~10th) |
 | `eggs_grade_a_large_doz` | grocery | US, South | usd_per_dozen | https://www.bls.gov/regions/mid-atlantic/data/averageretailfoodandenergyprices_usandsouth_table.htm | monthly (~10th) |
 | `milk_whole_gal` | grocery | US, South | usd_per_gal | same BLS table | monthly |
 | `bread_white_lb` | grocery | US, South | usd_per_lb | same BLS table | monthly |
@@ -28,8 +31,11 @@ Notes:
   BLS API series `APU0000708111`/`APU0300708111` (eggs), `APU0000709112`/`APU0300709112` (milk),
   `APU0000702111`/`APU0300702111` (bread), `APU0000703112`/`APU0300703112` (ground beef);
   NWS API CLI products for BNA (last 12) and the forecast for point 36.3048,-86.62.
-  AAA gas is attempted but returns HTTP 403 to GitHub's servers, so gas still comes from the
-  listed page or a dated AAA release.
+  EIA weekly gas/diesel (US and PADD 2 Midwest; Tennessee is in PADD 2), FRED `GASREGW`/`GASDESW`,
+  BLS `APU000074714`/`APU030074714` (gasoline). The AAA price page returns HTTP 403 to GitHub's
+  servers, but the newest AAA Tennessee weekly release (Mondays, found via the newsroom RSS feed)
+  is saved to `data/raw/latest/aaa_newsroom_tn.txt` with its date. Use it for `regular_tn_avg` /
+  `regular_nashville` (and US/diesel if it gives exact values) when it's newer than the last row.
 - Observed weather (what actually happened) is worth more long-term than
   forecasts. Forecasts are kept as context, with conditions text in `notes`.
 - BLS has no Oct 2025 data because of the 2025 lapse in appropriations.
