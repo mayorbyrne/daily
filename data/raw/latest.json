@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-09T03:59:34+00:00",
+  "fetched_at_utc": "2026-12-09T04:01:37+00:00",
   "fred": {
     "SP500": {
       "ok": true,
@@ -333,6 +333,38 @@
       {
         "issuanceTime": "2026-12-08T00:31:00+00:00",
         "summary_for": "DECEMBER 7 2026"
+      },
+      {
+        "issuanceTime": "2026-12-07T21:34:00+00:00",
+        "summary_for": "DECEMBER 7 2026"
+      },
+      {
+        "issuanceTime": "2026-12-07T07:31:00+00:00",
+        "summary_for": "DECEMBER 6 2026"
+      },
+      {
+        "issuanceTime": "2026-12-07T00:34:00+00:00",
+        "summary_for": "DECEMBER 6 2026"
+      },
+      {
+        "issuanceTime": "2026-12-06T21:23:00+00:00",
+        "summary_for": "DECEMBER 6 2026"
+      },
+      {
+        "issuanceTime": "2026-12-06T07:14:00+00:00",
+        "summary_for": "DECEMBER 5 2026"
+      },
+      {
+        "issuanceTime": "2026-12-06T00:33:00+00:00",
+        "summary_for": "DECEMBER 5 2026"
+      },
+      {
+        "issuanceTime": "2026-12-05T21:14:00+00:00",
+        "summary_for": "DECEMBER 5 2026"
+      },
+      {
+        "issuanceTime": "2026-12-05T07:07:00+00:00",
+        "summary_for": "DECEMBER 4 2026"
       }
     ],
     "note": "full text in data/raw/latest/nws_cli_bna.txt"
@@ -343,11 +375,11 @@
     "point": "36.3048,-86.62",
     "relative_location": "Hendersonville, TN",
     "updateTime": "2026-12-09T00:36:35+00:00",
-    "generatedAt": "2026-12-09T03:59:38+00:00",
+    "generatedAt": "2026-12-09T04:01:41+00:00",
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-08T21:00:00-06:00",
+        "startTime": "2026-12-08T22:00:00-06:00",
         "isDaytime": false,
         "temperature": 32,
         "temperatureUnit": "F",

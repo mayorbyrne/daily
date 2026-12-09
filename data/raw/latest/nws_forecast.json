@@ -40,7 +40,7 @@
     "properties": {
         "units": "us",
         "forecastGenerator": "BaselineForecastGenerator",
-        "generatedAt": "2026-12-09T03:59:38+00:00",
+        "generatedAt": "2026-12-09T04:01:41+00:00",
         "updateTime": "2026-12-09T00:36:35+00:00",
         "validTimes": "2026-12-08T18:00:00+00:00/P7DT7H",
         "elevation": {
@@ -51,7 +51,7 @@
             {
                 "number": 1,
                 "name": "Tonight",
-                "startTime": "2026-12-08T21:00:00-06:00",
+                "startTime": "2026-12-08T22:00:00-06:00",
                 "endTime": "2026-12-09T06:00:00-06:00",
                 "isDaytime": false,
                 "temperature": 32,
