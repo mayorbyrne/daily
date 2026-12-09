@@ -22,6 +22,14 @@ result: search snippets are often stale. Record the `as_of` date the source show
 | `fcst_tonight_low` / `fcst_next_high` | weather | Hendersonville_TN | degF | https://forecast.weather.gov/MapClick.php?lat=36.3048&lon=-86.62&FcstType=text | several times a day |
 
 Notes:
+- Automated fetch: `scripts/fetch_sources.py` (run by GitHub Actions) saves these to
+  `data/raw/latest.json` and `data/raw/latest/`:
+  FRED `SP500`, `CBBTCUSD`, `DEXUSEU`, `MORTGAGE30US`, `MORTGAGE15US` (fredgraph.csv);
+  BLS API series `APU0000708111`/`APU0300708111` (eggs), `APU0000709112`/`APU0300709112` (milk),
+  `APU0000702111`/`APU0300702111` (bread), `APU0000703112`/`APU0300703112` (ground beef);
+  NWS API CLI products for BNA (last 12) and the forecast for point 36.3048,-86.62.
+  AAA gas is attempted but returns HTTP 403 to GitHub's servers, so gas still comes from the
+  listed page or a dated AAA release.
 - Observed weather (what actually happened) is worth more long-term than
   forecasts. Forecasts are kept as context, with conditions text in `notes`.
 - BLS has no Oct 2025 data because of the 2025 lapse in appropriations.

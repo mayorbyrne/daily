@@ -9,7 +9,18 @@ Run date = the current date in America/Chicago.
 
 For each series in `data/SOURCES.md`:
 
-1. Open the listed source page directly (WebFetch). Fall back to a web search only if the
+1. First read `data/raw/latest.json` and the files in `data/raw/latest/`. A GitHub Actions
+   workflow (`.github/workflows/fetch-sources.yml`) downloads them at 02:15 and 17:15 UTC
+   from FRED (S&P 500, bitcoin, USD/EUR, mortgage rates), the BLS API (groceries), and the
+   NWS API (BNA climate reports, Hendersonville forecast). Check `fetched_at_utc` and each
+   source's `ok` flag. If the file is older than ~24 hours or a source shows `ok: false`, log it
+   and use step 1b for that series. FRED observations listed with a date count as explicit
+   values, so fill every dated observation newer than the last row, not just the latest.
+   For the BNA climate report, use the final report (issued the next morning) where one exists.
+   Skip a precipitation value shown as `MM` (missing). A trailing `R` means a record: drop
+   the `R` from the value and note it.
+1b. For anything the fetch file doesn't cover (AAA gas: AAA blocks GitHub's servers), open
+   the listed source page directly (WebFetch). Fall back to a web search only if the
    page fails, and only accept a value that has an explicit date on it.
 2. Read the value and the date the source says it applies to (`as_of`).
 3. Append a row **only if** `as_of` is newer than the latest existing row for that
