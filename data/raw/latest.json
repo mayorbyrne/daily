@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-09T04:12:54+00:00",
+  "fetched_at_utc": "2026-12-09T04:14:49+00:00",
   "fred": {
     "SP500": {
       "ok": true,
@@ -682,9 +682,31 @@
     }
   },
   "aaa_newsroom_tn": {
-    "ok": false,
-    "url": "https://newsroom.acg.aaa.com/",
-    "http": 200,
-    "error": "no tn-gas-prices link on newsroom home page"
+    "ok": true,
+    "url": "https://newsroom.acg.aaa.com/tn-gas-prices-hold-steady-12-7/",
+    "found_via": "https://newsroom.acg.aaa.com/feed/",
+    "other_links": [
+      "https://newsroom.acg.aaa.com/tn-gas-prices-fall-12-cents-11-30/",
+      "https://newsroom.acg.aaa.com/tn-gas-prices-fall-16-cents-ahead-of-thanksgiving/"
+    ],
+    "date_text": null,
+    "tried": [
+      {
+        "url": "https://newsroom.acg.aaa.com/?s=tn+gas+prices",
+        "http": 200,
+        "links_found": 0
+      },
+      {
+        "url": "https://newsroom.acg.aaa.com/",
+        "http": 200,
+        "links_found": 0
+      },
+      {
+        "url": "https://newsroom.acg.aaa.com/feed/",
+        "http": 200,
+        "links_found": 3
+      }
+    ],
+    "note": "release text in data/raw/latest/aaa_newsroom_tn.txt"
   }
 }
