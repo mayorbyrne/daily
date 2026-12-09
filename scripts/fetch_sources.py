@@ -115,7 +115,7 @@ def nws_cli():
         _, text = get(url, accept="application/ld+json")
         items = json.loads(text).get("@graph", [])
         products = []
-        for it in items[:4]:
+        for it in items[:12]:
             _, ptext = get(it["@id"], accept="application/ld+json")
             p = json.loads(ptext)
             products.append({"id": it["@id"], "issuanceTime": p.get("issuanceTime"),
