@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-09T04:01:37+00:00",
+  "fetched_at_utc": "2026-12-09T04:12:54+00:00",
   "fred": {
     "SP500": {
       "ok": true,
@@ -239,6 +239,100 @@
           "value": "6.50"
         }
       ]
+    },
+    "GASREGW": {
+      "ok": true,
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=GASREGW&cosd=2026-10-10",
+      "http": 200,
+      "latest": {
+        "date": "2026-12-07",
+        "value": "3.464"
+      },
+      "recent": [
+        {
+          "date": "2026-10-12",
+          "value": "4.331"
+        },
+        {
+          "date": "2026-10-19",
+          "value": "4.284"
+        },
+        {
+          "date": "2026-10-26",
+          "value": "4.269"
+        },
+        {
+          "date": "2026-11-02",
+          "value": "4.153"
+        },
+        {
+          "date": "2026-11-09",
+          "value": "3.995"
+        },
+        {
+          "date": "2026-11-16",
+          "value": "3.805"
+        },
+        {
+          "date": "2026-11-23",
+          "value": "3.642"
+        },
+        {
+          "date": "2026-11-30",
+          "value": "3.505"
+        },
+        {
+          "date": "2026-12-07",
+          "value": "3.464"
+        }
+      ]
+    },
+    "GASDESW": {
+      "ok": true,
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=GASDESW&cosd=2026-10-10",
+      "http": 200,
+      "latest": {
+        "date": "2026-12-07",
+        "value": "5.286"
+      },
+      "recent": [
+        {
+          "date": "2026-10-12",
+          "value": "6.179"
+        },
+        {
+          "date": "2026-10-19",
+          "value": "6.276"
+        },
+        {
+          "date": "2026-10-26",
+          "value": "6.352"
+        },
+        {
+          "date": "2026-11-02",
+          "value": "6.292"
+        },
+        {
+          "date": "2026-11-09",
+          "value": "6.127"
+        },
+        {
+          "date": "2026-11-16",
+          "value": "5.937"
+        },
+        {
+          "date": "2026-11-23",
+          "value": "5.695"
+        },
+        {
+          "date": "2026-11-30",
+          "value": "5.474"
+        },
+        {
+          "date": "2026-12-07",
+          "value": "5.286"
+        }
+      ]
     }
   },
   "bls": {
@@ -311,6 +405,22 @@
           "month": "2026-10",
           "value": "6.320"
         }
+      },
+      "APU000074714": {
+        "item": "gasoline_regular_bls",
+        "region": "US",
+        "latest": {
+          "month": "2026-10",
+          "value": "4.454"
+        }
+      },
+      "APU030074714": {
+        "item": "gasoline_regular_bls",
+        "region": "South",
+        "latest": {
+          "month": "2026-10",
+          "value": "3.897"
+        }
       }
     }
   },
@@ -375,16 +485,16 @@
     "point": "36.3048,-86.62",
     "relative_location": "Hendersonville, TN",
     "updateTime": "2026-12-09T00:36:35+00:00",
-    "generatedAt": "2026-12-09T04:01:41+00:00",
+    "generatedAt": "2026-12-09T02:32:28+00:00",
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-08T22:00:00-06:00",
+        "startTime": "2026-12-08T20:00:00-06:00",
         "isDaytime": false,
         "temperature": 32,
         "temperatureUnit": "F",
         "shortForecast": "Mostly Cloudy then Patchy Fog",
-        "detailedForecast": "Patchy fog after 2am. Mostly cloudy, with a low around 32. Wind around 0 mph."
+        "detailedForecast": "Patchy fog after 2am. Mostly cloudy, with a low around 32. North wind around 0 mph."
       },
       {
         "name": "Wednesday",
@@ -420,5 +530,161 @@
     "ok": false,
     "url": "https://gasprices.aaa.com/?state=TN",
     "error": "<HTTPError 403: 'Forbidden'>"
+  },
+  "eia_gas": {
+    "EMM_EPMR_PTE_NUS_DPG": {
+      "ok": true,
+      "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=EMM_EPMR_PTE_NUS_DPG&f=W",
+      "http": 200,
+      "item": "regular_weekly",
+      "region": "US",
+      "latest": {
+        "date": "2026-12-07",
+        "value": "3.464"
+      },
+      "recent": [
+        {
+          "date": "2026-11-02",
+          "value": "4.153"
+        },
+        {
+          "date": "2026-11-09",
+          "value": "3.995"
+        },
+        {
+          "date": "2026-11-16",
+          "value": "3.805"
+        },
+        {
+          "date": "2026-11-23",
+          "value": "3.642"
+        },
+        {
+          "date": "2026-11-30",
+          "value": "3.505"
+        },
+        {
+          "date": "2026-12-07",
+          "value": "3.464"
+        }
+      ]
+    },
+    "EMM_EPMR_PTE_R20_DPG": {
+      "ok": true,
+      "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=EMM_EPMR_PTE_R20_DPG&f=W",
+      "http": 200,
+      "item": "regular_weekly",
+      "region": "PADD2_Midwest",
+      "latest": {
+        "date": "2026-12-07",
+        "value": "3.166"
+      },
+      "recent": [
+        {
+          "date": "2026-11-02",
+          "value": "4.102"
+        },
+        {
+          "date": "2026-11-09",
+          "value": "3.868"
+        },
+        {
+          "date": "2026-11-16",
+          "value": "3.604"
+        },
+        {
+          "date": "2026-11-23",
+          "value": "3.380"
+        },
+        {
+          "date": "2026-11-30",
+          "value": "3.187"
+        },
+        {
+          "date": "2026-12-07",
+          "value": "3.166"
+        }
+      ]
+    },
+    "EMD_EPD2D_PTE_NUS_DPG": {
+      "ok": true,
+      "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=EMD_EPD2D_PTE_NUS_DPG&f=W",
+      "http": 200,
+      "item": "diesel_weekly",
+      "region": "US",
+      "latest": {
+        "date": "2026-12-07",
+        "value": "5.286"
+      },
+      "recent": [
+        {
+          "date": "2026-11-02",
+          "value": "6.292"
+        },
+        {
+          "date": "2026-11-09",
+          "value": "6.127"
+        },
+        {
+          "date": "2026-11-16",
+          "value": "5.937"
+        },
+        {
+          "date": "2026-11-23",
+          "value": "5.695"
+        },
+        {
+          "date": "2026-11-30",
+          "value": "5.474"
+        },
+        {
+          "date": "2026-12-07",
+          "value": "5.286"
+        }
+      ]
+    },
+    "EMD_EPD2D_PTE_R20_DPG": {
+      "ok": true,
+      "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=EMD_EPD2D_PTE_R20_DPG&f=W",
+      "http": 200,
+      "item": "diesel_weekly",
+      "region": "PADD2_Midwest",
+      "latest": {
+        "date": "2026-12-07",
+        "value": "5.161"
+      },
+      "recent": [
+        {
+          "date": "2026-11-02",
+          "value": "6.402"
+        },
+        {
+          "date": "2026-11-09",
+          "value": "6.201"
+        },
+        {
+          "date": "2026-11-16",
+          "value": "5.967"
+        },
+        {
+          "date": "2026-11-23",
+          "value": "5.671"
+        },
+        {
+          "date": "2026-11-30",
+          "value": "5.388"
+        },
+        {
+          "date": "2026-12-07",
+          "value": "5.161"
+        }
+      ]
+    }
+  },
+  "aaa_newsroom_tn": {
+    "ok": false,
+    "url": "https://newsroom.acg.aaa.com/",
+    "http": 200,
+    "error": "no tn-gas-prices link on newsroom home page"
   }
 }
