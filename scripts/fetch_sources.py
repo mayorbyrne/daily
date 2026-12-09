@@ -56,7 +56,8 @@ def html_to_text(s):
 def fred():
     out = {}
     start = (NOW - dt.timedelta(days=60)).date().isoformat()
-    for sid in ["SP500", "CBBTCUSD", "DEXUSEU", "MORTGAGE30US", "MORTGAGE15US"]:
+    for sid in ["SP500", "CBBTCUSD", "DEXUSEU", "MORTGAGE30US", "MORTGAGE15US",
+                "GASREGW", "GASDESW"]:
         url = f"https://fred.stlouisfed.org/graph/fredgraph.csv?id={sid}&cosd={start}"
         try:
             status, text = get(url, accept="text/csv")
@@ -79,6 +80,8 @@ BLS_SERIES = {
     "APU0300702111": ("bread_white_lb", "South"),
     "APU0000703112": ("ground_beef_100pct_lb", "US"),
     "APU0300703112": ("ground_beef_100pct_lb", "South"),
+    "APU000074714": ("gasoline_regular_bls", "US"),
+    "APU030074714": ("gasoline_regular_bls", "South"),
 }
 
 
@@ -179,11 +182,75 @@ def aaa():
         return {"ok": False, "url": url, "error": repr(e)}
 
 
+EIA_SERIES = {
+    "EMM_EPMR_PTE_NUS_DPG": ("regular_weekly", "US"),
+    "EMM_EPMR_PTE_R20_DPG": ("regular_weekly", "PADD2_Midwest"),
+    "EMD_EPD2D_PTE_NUS_DPG": ("diesel_weekly", "US"),
+    "EMD_EPD2D_PTE_R20_DPG": ("diesel_weekly", "PADD2_Midwest"),
+}
+MONTHS = {m: i for i, m in enumerate(
+    "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split(), 1)}
+
+
+def eia():
+    """EIA weekly retail prices (Monday). Tennessee is in PADD 2 (Midwest)."""
+    out = {}
+    for sid, (item, region) in EIA_SERIES.items():
+        url = f"https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s={sid}&f=W"
+        try:
+            status, text = get(url, ua=UA_BROWSER, accept="text/html")
+            plain = html_to_text(text)
+            save(f"eia_{sid}.txt", plain[-6000:])
+            obs = []
+            # Table rows look like: "2026-Dec | 12/01 | 3.123 | 12/08 | 3.100 | ..."
+            for m in re.finditer(r"(\d{4})-([A-Z][a-z]{2})((?:\s*\|\s*\d{2}/\d{2}\s*\|\s*[0-9.]*)+)", plain):
+                year = int(m.group(1))
+                for md, val in re.findall(r"(\d{2}/\d{2})\s*\|\s*([0-9.]+)", m.group(3)):
+                    mo, day = map(int, md.split("/"))
+                    y = year + (1 if MONTHS[m.group(2)] == 1 and mo == 12 else 0) - (
+                        1 if MONTHS[m.group(2)] == 12 and mo == 1 else 0)
+                    y = year if mo == MONTHS[m.group(2)] else y
+                    obs.append({"date": f"{y:04d}-{mo:02d}-{day:02d}", "value": val})
+            obs.sort(key=lambda o: o["date"])
+            out[sid] = {"ok": bool(obs), "url": url, "http": status, "item": item,
+                        "region": region, "latest": obs[-1] if obs else None,
+                        "recent": obs[-6:]}
+        except Exception as e:
+            out[sid] = {"ok": False, "url": url, "item": item, "region": region,
+                        "error": repr(e)}
+    return out
+
+
+def aaa_newsroom():
+    """AAA Tennessee weekly release (Mondays): TN and metro averages."""
+    url = "https://newsroom.acg.aaa.com/"
+    try:
+        status, text = get(url, ua=UA_BROWSER, accept="text/html")
+        links = []
+        for href in re.findall(r'href="(https://newsroom\.acg\.aaa\.com/tn-gas-prices[^"#]*)"', text):
+            if href not in links:
+                links.append(href)
+        if not links:
+            return {"ok": False, "url": url, "http": status,
+                    "error": "no tn-gas-prices link on newsroom home page"}
+        lurl = links[0]
+        _, page = get(lurl, ua=UA_BROWSER, accept="text/html")
+        plain = html_to_text(page)
+        save("aaa_newsroom_tn.txt", plain)
+        m = re.search(r"([A-Z][a-z]+\.? \d{1,2}, \d{4})", plain)
+        return {"ok": True, "url": lurl, "other_links": links[1:5],
+                "date_text": m.group(1) if m else None,
+                "note": "release text in data/raw/latest/aaa_newsroom_tn.txt"}
+    except Exception as e:
+        return {"ok": False, "url": url, "error": repr(e)}
+
+
 def main():
     os.makedirs(RAW, exist_ok=True)
     result = {"fetched_at_utc": NOW.isoformat(timespec="seconds")}
     for name, fn in [("fred", fred), ("bls", bls), ("nws_cli_bna", nws_cli),
-                     ("nws_forecast", nws_forecast), ("aaa_tn", aaa)]:
+                     ("nws_forecast", nws_forecast), ("aaa_tn", aaa),
+                     ("eia_gas", eia), ("aaa_newsroom_tn", aaa_newsroom)]:
         try:
             result[name] = fn()
         except Exception:
