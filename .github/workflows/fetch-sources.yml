@@ -1,0 +1,47 @@
+name: Fetch sources
+
+# Downloads the nightly routine's source data into data/raw/ so the scheduled
+# Claude run reads files instead of web pages. Runs before the 9:47 pm Central
+# routine in both CST and CDT (02:15 UTC = 8:15 pm CST / 9:15 pm CDT), plus
+# mid-day, on manual dispatch, and when this workflow or its script changes.
+on:
+  schedule:
+    - cron: "15 2 * * *"
+    - cron: "15 17 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/fetch-sources.yml"
+      - "scripts/fetch_sources.py"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fetch-sources
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Fetch
+        run: python scripts/fetch_sources.py
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/raw
+          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+          git commit -m "fetch: $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3; do
+            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            sleep 10
+          done
+          exit 1
