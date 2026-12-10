@@ -10,6 +10,7 @@ Practical how-to pages, one added per day. Grouped by section; newest last withi
 - [Carbon monoxide: detectors, symptoms, what to do](home/carbon-monoxide.md)
 - [Prepare for a multi-day power outage](home/power-outage.md)
 - [Unclog a drain without chemicals](home/unclog-drain.md)
+- [Fix a dripping faucet (compression, cartridge, disc, ball)](home/dripping-faucet.md)
 
 ## Car
 

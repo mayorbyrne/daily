@@ -8,7 +8,7 @@ The nightly job takes the first unchecked item. Reorder, add, or delete freely.
 - [x] Reset a tripped breaker or GFCI outlet (and when not to) (`home/breaker-gfci-reset`)
 - [x] Fix a running toilet (flapper, fill valve, chain) (`home/running-toilet`)
 - [x] Unclog a drain without chemicals (`home/unclog-drain`)
-- [ ] Fix a dripping faucet (cartridge vs compression)
+- [x] Fix a dripping faucet (cartridge vs compression) (`home/dripping-faucet`)
 - [ ] Patch small and medium drywall holes
 - [ ] Change an HVAC filter and basic furnace troubleshooting
 - [ ] Clean gutters and check downspouts
