@@ -9,7 +9,7 @@ The nightly job takes the first unchecked item. Reorder, add, or delete freely.
 - [x] Fix a running toilet (flapper, fill valve, chain) (`home/running-toilet`)
 - [x] Unclog a drain without chemicals (`home/unclog-drain`)
 - [x] Fix a dripping faucet (cartridge vs compression) (`home/dripping-faucet`)
-- [ ] Patch small and medium drywall holes
+- [x] Patch small and medium drywall holes (`home/drywall-patch`)
 - [ ] Change an HVAC filter and basic furnace troubleshooting
 - [ ] Clean gutters and check downspouts
 - [ ] Caulk a tub or shower properly

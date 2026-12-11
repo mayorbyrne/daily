@@ -11,6 +11,7 @@ Practical how-to pages, one added per day. Grouped by section; newest last withi
 - [Prepare for a multi-day power outage](home/power-outage.md)
 - [Unclog a drain without chemicals](home/unclog-drain.md)
 - [Fix a dripping faucet (compression, cartridge, disc, ball)](home/dripping-faucet.md)
+- [Patch small and medium drywall holes](home/drywall-patch.md)
 
 ## Car
 
