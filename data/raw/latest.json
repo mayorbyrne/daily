@@ -1,19 +1,15 @@
 {
-  "fetched_at_utc": "2026-12-10T05:42:37+00:00",
+  "fetched_at_utc": "2026-12-11T08:31:59+00:00",
   "fred": {
     "SP500": {
       "ok": true,
-      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500&cosd=2026-10-11",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500&cosd=2026-10-12",
       "http": 200,
       "latest": {
-        "date": "2026-12-08",
-        "value": "7257.08"
+        "date": "2026-12-09",
+        "value": "7258.07"
       },
       "recent": [
-        {
-          "date": "2026-11-24",
-          "value": "7201.09"
-        },
         {
           "date": "2026-11-25",
           "value": "7182.78"
@@ -49,22 +45,22 @@
         {
           "date": "2026-12-08",
           "value": "7257.08"
+        },
+        {
+          "date": "2026-12-09",
+          "value": "7258.07"
         }
       ]
     },
     "CBBTCUSD": {
       "ok": true,
-      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CBBTCUSD&cosd=2026-10-11",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CBBTCUSD&cosd=2026-10-12",
       "http": 200,
       "latest": {
-        "date": "2026-12-09",
-        "value": "49704.00"
+        "date": "2026-12-10",
+        "value": "47324.78"
       },
       "recent": [
-        {
-          "date": "2026-11-30",
-          "value": "59340.39"
-        },
         {
           "date": "2026-12-01",
           "value": "59737.36"
@@ -99,13 +95,17 @@
         },
         {
           "date": "2026-12-09",
-          "value": "49704.00"
+          "value": "46884.03"
+        },
+        {
+          "date": "2026-12-10",
+          "value": "47324.78"
         }
       ]
     },
     "DEXUSEU": {
       "ok": true,
-      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXUSEU&cosd=2026-10-11",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXUSEU&cosd=2026-10-12",
       "http": 200,
       "latest": {
         "date": "2026-12-04",
@@ -156,11 +156,11 @@
     },
     "MORTGAGE30US": {
       "ok": true,
-      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=MORTGAGE30US&cosd=2026-10-11",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=MORTGAGE30US&cosd=2026-10-12",
       "http": 200,
       "latest": {
-        "date": "2026-12-03",
-        "value": "7.21"
+        "date": "2026-12-10",
+        "value": "7.23"
       },
       "recent": [
         {
@@ -194,16 +194,20 @@
         {
           "date": "2026-12-03",
           "value": "7.21"
+        },
+        {
+          "date": "2026-12-10",
+          "value": "7.23"
         }
       ]
     },
     "MORTGAGE15US": {
       "ok": true,
-      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=MORTGAGE15US&cosd=2026-10-11",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=MORTGAGE15US&cosd=2026-10-12",
       "http": 200,
       "latest": {
-        "date": "2026-12-03",
-        "value": "6.50"
+        "date": "2026-12-10",
+        "value": "6.51"
       },
       "recent": [
         {
@@ -237,12 +241,16 @@
         {
           "date": "2026-12-03",
           "value": "6.50"
+        },
+        {
+          "date": "2026-12-10",
+          "value": "6.51"
         }
       ]
     },
     "GASREGW": {
       "ok": true,
-      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=GASREGW&cosd=2026-10-11",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=GASREGW&cosd=2026-10-12",
       "http": 200,
       "latest": {
         "date": "2026-12-07",
@@ -289,7 +297,7 @@
     },
     "GASDESW": {
       "ok": true,
-      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=GASDESW&cosd=2026-10-11",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=GASDESW&cosd=2026-10-12",
       "http": 200,
       "latest": {
         "date": "2026-12-07",
@@ -346,80 +354,80 @@
         "item": "eggs_grade_a_large_doz",
         "region": "US",
         "latest": {
-          "month": "2026-10",
-          "value": "2.320"
+          "month": "2026-11",
+          "value": "2.301"
         }
       },
       "APU0300708111": {
         "item": "eggs_grade_a_large_doz",
         "region": "South",
         "latest": {
-          "month": "2026-10",
-          "value": "2.372"
+          "month": "2026-11",
+          "value": "2.383"
         }
       },
       "APU0000709112": {
         "item": "milk_whole_gal",
         "region": "US",
         "latest": {
-          "month": "2026-10",
-          "value": "4.101"
+          "month": "2026-11",
+          "value": "4.187"
         }
       },
       "APU0300709112": {
         "item": "milk_whole_gal",
         "region": "South",
         "latest": {
-          "month": "2026-10",
-          "value": "3.927"
+          "month": "2026-11",
+          "value": "3.944"
         }
       },
       "APU0000702111": {
         "item": "bread_white_lb",
         "region": "US",
         "latest": {
-          "month": "2026-10",
-          "value": "1.861"
+          "month": "2026-11",
+          "value": "1.875"
         }
       },
       "APU0300702111": {
         "item": "bread_white_lb",
         "region": "South",
         "latest": {
-          "month": "2026-10",
-          "value": "1.742"
+          "month": "2026-11",
+          "value": "1.765"
         }
       },
       "APU0000703112": {
         "item": "ground_beef_100pct_lb",
         "region": "US",
         "latest": {
-          "month": "2026-10",
-          "value": "6.755"
+          "month": "2026-11",
+          "value": "6.761"
         }
       },
       "APU0300703112": {
         "item": "ground_beef_100pct_lb",
         "region": "South",
         "latest": {
-          "month": "2026-10",
-          "value": "6.320"
+          "month": "2026-11",
+          "value": "6.296"
         }
       },
       "APU000074714": {
         "item": "gasoline_regular_bls",
         "region": "US",
         "latest": {
-          "month": "2026-10",
-          "value": "4.454"
+          "month": "2026-11",
+          "value": "3.948"
         }
       },
       "APU030074714": {
         "item": "gasoline_regular_bls",
         "region": "South",
         "latest": {
-          "month": "2026-10",
-          "value": "3.897"
+          "month": "2026-11",
+          "value": "3.381"
         }
       }
     }
@@ -428,6 +436,22 @@
     "ok": true,
     "url": "https://api.weather.gov/products/types/CLI/locations/BNA",
     "products": [
+      {
+        "issuanceTime": "2026-12-11T06:31:00+00:00",
+        "summary_for": "DECEMBER 10 2026"
+      },
+      {
+        "issuanceTime": "2026-12-11T00:39:00+00:00",
+        "summary_for": "DECEMBER 10 2026"
+      },
+      {
+        "issuanceTime": "2026-12-10T21:38:00+00:00",
+        "summary_for": "DECEMBER 10 2026"
+      },
+      {
+        "issuanceTime": "2026-12-10T07:13:00+00:00",
+        "summary_for": "DECEMBER 9 2026"
+      },
       {
         "issuanceTime": "2026-12-10T00:35:00+00:00",
         "summary_for": "DECEMBER 9 2026"
@@ -459,22 +483,6 @@
       {
         "issuanceTime": "2026-12-07T21:34:00+00:00",
         "summary_for": "DECEMBER 7 2026"
-      },
-      {
-        "issuanceTime": "2026-12-07T07:31:00+00:00",
-        "summary_for": "DECEMBER 6 2026"
-      },
-      {
-        "issuanceTime": "2026-12-07T00:34:00+00:00",
-        "summary_for": "DECEMBER 6 2026"
-      },
-      {
-        "issuanceTime": "2026-12-06T21:23:00+00:00",
-        "summary_for": "DECEMBER 6 2026"
-      },
-      {
-        "issuanceTime": "2026-12-06T07:14:00+00:00",
-        "summary_for": "DECEMBER 5 2026"
       }
     ],
     "note": "full text in data/raw/latest/nws_cli_bna.txt"
@@ -484,35 +492,17 @@
     "url": "https://api.weather.gov/gridpoints/OHX/56,63/forecast",
     "point": "36.3048,-86.62",
     "relative_location": "Hendersonville, TN",
-    "updateTime": "2026-12-10T00:46:43+00:00",
-    "generatedAt": "2026-12-10T05:42:41+00:00",
+    "updateTime": "2026-12-11T06:31:21+00:00",
+    "generatedAt": "2026-12-11T08:33:11+00:00",
     "periods": [
       {
-        "name": "Tonight",
-        "startTime": "2026-12-09T23:00:00-06:00",
+        "name": "Overnight",
+        "startTime": "2026-12-11T02:00:00-06:00",
         "isDaytime": false,
-        "temperature": 32,
+        "temperature": 29,
         "temperatureUnit": "F",
         "shortForecast": "Mostly Clear",
-        "detailedForecast": "Mostly clear, with a low around 32. South southwest wind around 0 mph."
-      },
-      {
-        "name": "Thursday",
-        "startTime": "2026-12-10T06:00:00-06:00",
-        "isDaytime": true,
-        "temperature": 54,
-        "temperatureUnit": "F",
-        "shortForecast": "Mostly Sunny then Rain Showers Likely",
-        "detailedForecast": "Rain showers likely after noon. Mostly sunny. High near 54, with temperatures falling to around 45 in the afternoon. Southwest wind 0 to 15 mph, with gusts as high as 25 mph. Chance of precipitation is 70%. New rainfall amounts less than a tenth of an inch possible."
-      },
-      {
-        "name": "Thursday Night",
-        "startTime": "2026-12-10T18:00:00-06:00",
-        "isDaytime": false,
-        "temperature": 30,
-        "temperatureUnit": "F",
-        "shortForecast": "Chance Rain Showers then Mostly Cloudy",
-        "detailedForecast": "A chance of rain showers before 10pm. Mostly cloudy, with a low around 30. West northwest wind 5 to 15 mph, with gusts as high as 25 mph. Chance of precipitation is 40%. New rainfall amounts less than a tenth of an inch possible."
+        "detailedForecast": "Mostly clear, with a low around 29. West wind 5 to 10 mph."
       },
       {
         "name": "Friday",
@@ -521,7 +511,25 @@
         "temperature": 52,
         "temperatureUnit": "F",
         "shortForecast": "Sunny",
-        "detailedForecast": "Sunny, with a high near 52. West southwest wind 0 to 5 mph."
+        "detailedForecast": "Sunny. High near 52, with temperatures falling to around 47 in the afternoon. Southwest wind 0 to 5 mph."
+      },
+      {
+        "name": "Friday Night",
+        "startTime": "2026-12-11T18:00:00-06:00",
+        "isDaytime": false,
+        "temperature": 35,
+        "temperatureUnit": "F",
+        "shortForecast": "Clear",
+        "detailedForecast": "Clear, with a low around 35. South wind around 5 mph."
+      },
+      {
+        "name": "Saturday",
+        "startTime": "2026-12-12T06:00:00-06:00",
+        "isDaytime": true,
+        "temperature": 57,
+        "temperatureUnit": "F",
+        "shortForecast": "Partly Sunny",
+        "detailedForecast": "Partly sunny, with a high near 57. South southeast wind 5 to 15 mph, with gusts as high as 25 mph."
       }
     ],
     "alerts": []
