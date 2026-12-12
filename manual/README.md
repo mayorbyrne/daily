@@ -12,6 +12,7 @@ Practical how-to pages, one added per day. Grouped by section; newest last withi
 - [Unclog a drain without chemicals](home/unclog-drain.md)
 - [Fix a dripping faucet (compression, cartridge, disc, ball)](home/dripping-faucet.md)
 - [Patch small and medium drywall holes](home/drywall-patch.md)
+- [Change an HVAC filter and basic furnace troubleshooting](home/hvac-filter-furnace.md)
 
 ## Car
 
