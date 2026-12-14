@@ -14,6 +14,7 @@ Practical how-to pages, one added per day. Grouped by section; newest last withi
 - [Patch small and medium drywall holes](home/drywall-patch.md)
 - [Change an HVAC filter and basic furnace troubleshooting](home/hvac-filter-furnace.md)
 - [Clean gutters and check downspouts](home/gutters-downspouts.md)
+- [Caulk a tub or shower properly](home/caulk-tub-shower.md)
 
 ## Car
 

@@ -12,7 +12,7 @@ The nightly job takes the first unchecked item. Reorder, add, or delete freely.
 - [x] Patch small and medium drywall holes (`home/drywall-patch`)
 - [x] Change an HVAC filter and basic furnace troubleshooting (`home/hvac-filter-furnace`)
 - [x] Clean gutters and check downspouts (`home/gutters-downspouts`)
-- [ ] Caulk a tub or shower properly
+- [x] Caulk a tub or shower properly (`home/caulk-tub-shower`)
 - [x] Carbon monoxide: detectors, symptoms, what to do (`home/carbon-monoxide`)
 - [x] Prepare for a multi-day power outage (`home/power-outage`)
 - [ ] Tornado safety and a home shelter plan
