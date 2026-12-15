@@ -15,6 +15,7 @@ Practical how-to pages, one added per day. Grouped by section; newest last withi
 - [Change an HVAC filter and basic furnace troubleshooting](home/hvac-filter-furnace.md)
 - [Clean gutters and check downspouts](home/gutters-downspouts.md)
 - [Caulk a tub or shower properly](home/caulk-tub-shower.md)
+- [Tornado safety and a home shelter plan](home/tornado-safety.md)
 
 ## Car
 
