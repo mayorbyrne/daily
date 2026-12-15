@@ -1,9 +1,9 @@
 {
-  "fetched_at_utc": "2026-12-14T17:21:12+00:00",
+  "fetched_at_utc": "2026-12-15T13:17:37+00:00",
   "fred": {
     "SP500": {
       "ok": true,
-      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500&cosd=2026-10-15",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500&cosd=2026-10-16",
       "http": 200,
       "latest": {
         "date": "2026-12-11",
@@ -54,17 +54,13 @@
     },
     "CBBTCUSD": {
       "ok": true,
-      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CBBTCUSD&cosd=2026-10-15",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CBBTCUSD&cosd=2026-10-16",
       "http": 200,
       "latest": {
-        "date": "2026-12-13",
-        "value": "47723.92"
+        "date": "2026-12-14",
+        "value": "45515.04"
       },
       "recent": [
-        {
-          "date": "2026-12-04",
-          "value": "43023.47"
-        },
         {
           "date": "2026-12-05",
           "value": "46390.51"
@@ -99,39 +95,23 @@
         },
         {
           "date": "2026-12-13",
-          "value": "47723.92"
+          "value": "45702.56"
+        },
+        {
+          "date": "2026-12-14",
+          "value": "45515.04"
         }
       ]
     },
     "DEXUSEU": {
       "ok": true,
-      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXUSEU&cosd=2026-10-15",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXUSEU&cosd=2026-10-16",
       "http": 200,
       "latest": {
-        "date": "2026-12-04",
-        "value": "1.0841"
+        "date": "2026-12-11",
+        "value": "1.0790"
       },
       "recent": [
-        {
-          "date": "2026-11-20",
-          "value": "1.0981"
-        },
-        {
-          "date": "2026-11-23",
-          "value": "1.0894"
-        },
-        {
-          "date": "2026-11-24",
-          "value": "1.0968"
-        },
-        {
-          "date": "2026-11-25",
-          "value": "1.0979"
-        },
-        {
-          "date": "2026-11-27",
-          "value": "1.0939"
-        },
         {
           "date": "2026-11-30",
           "value": "1.0868"
@@ -151,22 +131,38 @@
         {
           "date": "2026-12-04",
           "value": "1.0841"
+        },
+        {
+          "date": "2026-12-07",
+          "value": "1.0867"
+        },
+        {
+          "date": "2026-12-08",
+          "value": "1.0868"
+        },
+        {
+          "date": "2026-12-09",
+          "value": "1.0874"
+        },
+        {
+          "date": "2026-12-10",
+          "value": "1.0805"
+        },
+        {
+          "date": "2026-12-11",
+          "value": "1.0790"
         }
       ]
     },
     "MORTGAGE30US": {
       "ok": true,
-      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=MORTGAGE30US&cosd=2026-10-15",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=MORTGAGE30US&cosd=2026-10-16",
       "http": 200,
       "latest": {
         "date": "2026-12-10",
         "value": "7.23"
       },
       "recent": [
-        {
-          "date": "2026-10-15",
-          "value": "7.40"
-        },
         {
           "date": "2026-10-22",
           "value": "7.32"
@@ -203,17 +199,13 @@
     },
     "MORTGAGE15US": {
       "ok": true,
-      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=MORTGAGE15US&cosd=2026-10-15",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=MORTGAGE15US&cosd=2026-10-16",
       "http": 200,
       "latest": {
         "date": "2026-12-10",
         "value": "6.51"
       },
       "recent": [
-        {
-          "date": "2026-10-15",
-          "value": "6.71"
-        },
         {
           "date": "2026-10-22",
           "value": "6.68"
@@ -250,7 +242,7 @@
     },
     "GASREGW": {
       "ok": true,
-      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=GASREGW&cosd=2026-10-15",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=GASREGW&cosd=2026-10-16",
       "http": 200,
       "latest": {
         "date": "2026-12-07",
@@ -293,7 +285,7 @@
     },
     "GASDESW": {
       "ok": true,
-      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=GASDESW&cosd=2026-10-15",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=GASDESW&cosd=2026-10-16",
       "http": 200,
       "latest": {
         "date": "2026-12-07",
@@ -429,6 +421,18 @@
     "url": "https://api.weather.gov/products/types/CLI/locations/BNA",
     "products": [
       {
+        "issuanceTime": "2026-12-15T06:26:00+00:00",
+        "summary_for": "DECEMBER 14 2026"
+      },
+      {
+        "issuanceTime": "2026-12-15T00:32:00+00:00",
+        "summary_for": "DECEMBER 14 2026"
+      },
+      {
+        "issuanceTime": "2026-12-14T21:17:00+00:00",
+        "summary_for": "DECEMBER 14 2026"
+      },
+      {
         "issuanceTime": "2026-12-14T06:18:00+00:00",
         "summary_for": "DECEMBER 13 2026"
       },
@@ -463,18 +467,6 @@
       {
         "issuanceTime": "2026-12-11T21:16:00+00:00",
         "summary_for": "DECEMBER 11 2026"
-      },
-      {
-        "issuanceTime": "2026-12-11T06:31:00+00:00",
-        "summary_for": "DECEMBER 10 2026"
-      },
-      {
-        "issuanceTime": "2026-12-11T00:39:00+00:00",
-        "summary_for": "DECEMBER 10 2026"
-      },
-      {
-        "issuanceTime": "2026-12-10T21:38:00+00:00",
-        "summary_for": "DECEMBER 10 2026"
       }
     ],
     "note": "full text in data/raw/latest/nws_cli_bna.txt"
@@ -484,44 +476,44 @@
     "url": "https://api.weather.gov/gridpoints/OHX/56,63/forecast",
     "point": "36.3048,-86.62",
     "relative_location": "Hendersonville, TN",
-    "updateTime": "2026-12-14T16:06:33+00:00",
-    "generatedAt": "2026-12-14T16:33:06+00:00",
+    "updateTime": "2026-12-15T10:46:58+00:00",
+    "generatedAt": "2026-12-15T13:18:44+00:00",
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-14T10:00:00-06:00",
-        "isDaytime": true,
-        "temperature": 65,
-        "temperatureUnit": "F",
-        "shortForecast": "Showers And Thunderstorms",
-        "detailedForecast": "Rain showers likely before 3pm, then showers and thunderstorms. Mostly cloudy. High near 65, with temperatures falling to around 56 in the afternoon. West southwest wind 10 to 15 mph, with gusts as high as 25 mph. Chance of precipitation is 90%. New rainfall amounts less than a tenth of an inch possible."
-      },
-      {
-        "name": "Tonight",
-        "startTime": "2026-12-14T18:00:00-06:00",
-        "isDaytime": false,
-        "temperature": 30,
-        "temperatureUnit": "F",
-        "shortForecast": "Slight Chance Rain Showers then Cloudy",
-        "detailedForecast": "A slight chance of rain showers before 7pm. Cloudy, with a low around 30. Northwest wind 10 to 15 mph, with gusts as high as 25 mph. Chance of precipitation is 20%. New rainfall amounts less than a tenth of an inch possible."
-      },
-      {
-        "name": "Tuesday",
-        "startTime": "2026-12-15T06:00:00-06:00",
+        "startTime": "2026-12-15T07:00:00-06:00",
         "isDaytime": true,
         "temperature": 43,
         "temperatureUnit": "F",
-        "shortForecast": "Partly Sunny then Chance Rain Showers",
-        "detailedForecast": "A chance of rain showers after 3pm. Partly sunny, with a high near 43. West northwest wind 5 to 10 mph."
+        "shortForecast": "Mostly Cloudy then Chance Rain Showers",
+        "detailedForecast": "A chance of rain showers after 3pm. Mostly cloudy, with a high near 43. West northwest wind 5 to 10 mph. Chance of precipitation is 20%."
       },
       {
-        "name": "Tuesday Night",
+        "name": "Tonight",
         "startTime": "2026-12-15T18:00:00-06:00",
         "isDaytime": false,
         "temperature": 23,
         "temperatureUnit": "F",
-        "shortForecast": "Slight Chance Snow Showers then Partly Cloudy",
-        "detailedForecast": "A slight chance of rain showers before 7pm, then a slight chance of snow showers between 7pm and 8pm, then a slight chance of rain and snow showers between 8pm and 9pm. Partly cloudy, with a low around 23. West wind 0 to 5 mph. Chance of precipitation is 20%."
+        "shortForecast": "Chance Snow Showers then Mostly Cloudy",
+        "detailedForecast": "A chance of snow showers before midnight. Mostly cloudy, with a low around 23. West wind 0 to 5 mph. Chance of precipitation is 20%."
+      },
+      {
+        "name": "Wednesday",
+        "startTime": "2026-12-16T06:00:00-06:00",
+        "isDaytime": true,
+        "temperature": 46,
+        "temperatureUnit": "F",
+        "shortForecast": "Sunny",
+        "detailedForecast": "Sunny, with a high near 46. South wind 0 to 5 mph."
+      },
+      {
+        "name": "Wednesday Night",
+        "startTime": "2026-12-16T18:00:00-06:00",
+        "isDaytime": false,
+        "temperature": 31,
+        "temperatureUnit": "F",
+        "shortForecast": "Mostly Clear then Chance Snow Showers",
+        "detailedForecast": "A chance of snow showers after midnight. Mostly clear, with a low around 31. South southeast wind 5 to 15 mph, with gusts as high as 25 mph."
       }
     ],
     "alerts": []
@@ -530,7 +522,7 @@
     "ok": true,
     "url": "https://gasprices.aaa.com/?state=TN",
     "http": 200,
-    "price_as_of": "12/14/26",
+    "price_as_of": "12/15/26",
     "note": "page text in data/raw/latest/aaa_tn.txt"
   },
   "eia_gas": {
@@ -685,12 +677,13 @@
   },
   "aaa_newsroom_tn": {
     "ok": true,
-    "url": "https://newsroom.acg.aaa.com/tn-gas-prices-hold-steady-12-7/",
+    "url": "https://newsroom.acg.aaa.com/tn-gas-prices-fall-seven-cents-12-14/",
     "found_via": "https://newsroom.acg.aaa.com/feed/",
     "other_links": [
+      "https://newsroom.acg.aaa.com/tn-gas-prices-hold-steady-12-7/",
       "https://newsroom.acg.aaa.com/tn-gas-prices-fall-12-cents-11-30/"
     ],
-    "date_text": null,
+    "date_text": "December 14, 2026",
     "tried": [
       {
         "url": "https://newsroom.acg.aaa.com/?s=tn+gas+prices",
@@ -705,7 +698,7 @@
       {
         "url": "https://newsroom.acg.aaa.com/feed/",
         "http": 200,
-        "links_found": 2
+        "links_found": 3
       }
     ],
     "note": "release text in data/raw/latest/aaa_newsroom_tn.txt"
