@@ -1,4 +1,4 @@
-4.872    | 08/22  | 4.890    | 08/29  | 5.172    | 
+08/22  | 4.890    | 08/29  | 5.172    | 
    2022-Sep | 09/05  | 5.132    | 09/12  | 5.085    | 09/19  | 4.995    | 09/26  | 4.881    |   |     | 
    2022-Oct | 10/03  | 4.819    | 10/10  | 5.270    | 10/17  | 5.346    | 10/24  | 5.369    | 10/31  | 5.327    | 
    2022-Nov | 11/07  | 5.351    | 11/14  | 5.321    | 11/21  | 5.231    | 11/28  | 5.108    |   |     | 
@@ -54,12 +54,12 @@
    2026-Sep | 09/07  | 5.946    | 09/14  | 6.250    | 09/21  | 6.680    | 09/28  | 6.526    |   |     | 
    2026-Oct | 10/05  | 6.286    | 10/12  | 6.259    | 10/19  | 6.352    | 10/26  | 6.480    |   |     | 
    2026-Nov | 11/02  | 6.402    | 11/09  | 6.201    | 11/16  | 5.967    | 11/23  | 5.671    | 11/30  | 5.388    | 
-   2026-Dec | 12/07  | 5.161    |   |     |   |     |   |     |   |     | 
+   2026-Dec | 12/07  | 5.161    | 12/14  | 4.828    |   |     |   |     |   |     | 
  | 
  - = No Data Reported;  -- = Not Applicable;  NA = Not Available;  W = Withheld to avoid disclosure of individual company data. | 
  | 
- Release Date: 12/8/2026 | 
- Next Release Date: 12/15/2026 | 
+ Release Date: 12/15/2026 | 
+ Next Release Date: 12/22/2026 | 
  Referring Pages:
  Midwest (PADD 2) Gasoline and Diesel Retail Prices 
  Retail Prices for Diesel (On-Highway) - All Types
