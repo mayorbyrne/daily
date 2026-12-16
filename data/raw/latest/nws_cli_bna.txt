@@ -1,3 +1,98 @@
+https://api.weather.gov/products/4602efff-241d-4e9e-a63d-4304133e7426
+issuanceTime: 2026-12-16T22:20:00+00:00
+
+
+000
+CDUS44 KOHX 162220
+CLIBNA
+
+CLIMATE REPORT 
+NATIONAL WEATHER SERVICE NASHVILLE, TN
+420 PM CST WED DEC 16 2026
+
+...................................
+
+...THE NASHVILLE CLIMATE SUMMARY FOR DECEMBER 16 2026...
+VALID TODAY AS OF 0400 PM LOCAL TIME.
+
+CLIMATE NORMAL PERIOD: 1991 TO 2020
+CLIMATE RECORD PERIOD: 1871 TO 2026
+
+
+WEATHER ITEM   OBSERVED TIME   RECORD YEAR NORMAL DEPARTURE           
+                VALUE   (LST)  VALUE       VALUE  FROM               
+                                                  NORMAL           
+................................................................
+TEMPERATURE (F)                                                          
+ TODAY                                                               
+  MAXIMUM         47   2:59 PM  74    1984  52     -5                 
+  MINIMUM         24   6:57 AM   2    1989  33     -9                 
+  AVERAGE         36                        43     -7              
+
+PRECIPITATION (IN)                                                    
+  TODAY            0.00          2.44 1996   0.15  -0.15              
+  MONTH TO DATE    3.98                      2.48   1.50              
+  SINCE JAN 1     38.79                     48.56  -9.77              
+
+SNOWFALL (IN)                                                              
+  TODAY            0.0           0.3  1932                            
+  MONTH TO DATE    T                                                  
+  SINCE DEC 1      T                                                  
+  SINCE JUL 1      0.3                                                
+
+DEGREE DAYS                                                           
+ HEATING                                                              
+  TODAY           29                                7                 
+  MONTH TO DATE  252                              -83                 
+  SINCE DEC 1    252                              -83                 
+  SINCE JUL 1    704                             -257                 
+
+ COOLING                                                              
+  TODAY            0                                0                 
+  MONTH TO DATE    4                                4                 
+  SINCE DEC 1      4                                4                 
+  SINCE JAN 1   2418                              546                 
+................................................................
+
+
+WIND (MPH)                                                            
+  HIGHEST WIND SPEED    12   HIGHEST WIND DIRECTION     S (180)       
+  HIGHEST GUST SPEED    16   HIGHEST GUST DIRECTION     S (170)       
+  AVERAGE WIND SPEED     5.2                                        
+
+
+RELATIVE HUMIDITY (PERCENT)
+ HIGHEST    88                                                        
+ LOWEST     42                                                        
+ AVERAGE    65                                                        
+
+..........................................................
+
+
+THE NASHVILLE CLIMATE NORMALS FOR TOMORROW
+                         NORMAL    RECORD    YEAR                     
+ MAXIMUM TEMPERATURE (F)   52        75      1924                      
+ MINIMUM TEMPERATURE (F)   33         9      1972                      
+
+
+SUNRISE AND SUNSET                                                    
+DECEMBER 16 2026......SUNRISE   6:51 AM CST   SUNSET   4:34 PM CST     
+DECEMBER 17 2026......SUNRISE   6:52 AM CST   SUNSET   4:34 PM CST     
+
+
+-  INDICATES NEGATIVE NUMBERS.
+R  INDICATES RECORD WAS SET OR TIED.
+MM INDICATES DATA IS MISSING.
+T  INDICATES TRACE AMOUNT.
+
+
+
+
+$$
+
+
+==========
+
 https://api.weather.gov/products/3f401465-cc6e-421c-8360-1f2250575bea
 issuanceTime: 2026-12-16T06:23:00+00:00
 
@@ -1009,102 +1104,6 @@ WIND (MPH)
   HIGHEST WIND SPEED    22   HIGHEST WIND DIRECTION     S (180)       
   HIGHEST GUST SPEED    38   HIGHEST GUST DIRECTION     S (170)       
   AVERAGE WIND SPEED     9.5                                        
-
-
-RELATIVE HUMIDITY (PERCENT)
- HIGHEST    73                                                        
- LOWEST     23                                                        
- AVERAGE    48                                                        
-
-..........................................................
-
-
-THE NASHVILLE CLIMATE NORMALS FOR TOMORROW
-                         NORMAL    RECORD    YEAR                     
- MAXIMUM TEMPERATURE (F)   53        76      2015                      
- MINIMUM TEMPERATURE (F)   34        -7      1962                      
-
-
-SUNRISE AND SUNSET                                                    
-DECEMBER 12 2026......SUNRISE   6:48 AM CST   SUNSET   4:33 PM CST     
-DECEMBER 13 2026......SUNRISE   6:49 AM CST   SUNSET   4:33 PM CST     
-
-
--  INDICATES NEGATIVE NUMBERS.
-R  INDICATES RECORD WAS SET OR TIED.
-MM INDICATES DATA IS MISSING.
-T  INDICATES TRACE AMOUNT.
-
-
-
-
-$$
-
-
-==========
-
-https://api.weather.gov/products/85f0ab55-f638-4b5c-b598-48ff0253fc9d
-issuanceTime: 2026-12-12T21:17:00+00:00
-
-
-000
-CDUS44 KOHX 122117
-CLIBNA
-
-CLIMATE REPORT 
-NATIONAL WEATHER SERVICE NASHVILLE, TN
-317 PM CST SAT DEC 12 2026
-
-...................................
-
-...THE NASHVILLE CLIMATE SUMMARY FOR DECEMBER 12 2026...
-VALID TODAY AS OF 0300 PM LOCAL TIME.
-
-CLIMATE NORMAL PERIOD: 1991 TO 2020
-CLIMATE RECORD PERIOD: 1871 TO 2026
-
-
-WEATHER ITEM   OBSERVED TIME   RECORD YEAR NORMAL DEPARTURE           
-                VALUE   (LST)  VALUE       VALUE  FROM               
-                                                  NORMAL           
-................................................................
-TEMPERATURE (F)                                                          
- TODAY                                                               
-  MAXIMUM         60   2:47 PM  70    1873  53      7                 
-                                      2015                           
-  MINIMUM         35   7:12 AM  -4    1962  34      1                 
-  AVERAGE         48                        43      5              
-
-PRECIPITATION (IN)                                                    
-  TODAY            0.00          2.41 1949   0.15  -0.15              
-  MONTH TO DATE    3.53                      1.87   1.66              
-  SINCE JAN 1     38.34                     47.95  -9.61              
-
-SNOWFALL (IN)                                                              
-  TODAY            0.0           2.6  2010                            
-  MONTH TO DATE    0.0                                                
-  SINCE DEC 1      0.0                                                
-  SINCE JUL 1      0.3                                                
-
-DEGREE DAYS                                                           
- HEATING                                                              
-  TODAY           17                               -5                 
-  MONTH TO DATE  169                              -78                 
-  SINCE DEC 1    169                              -78                 
-  SINCE JUL 1    621                             -252                 
-
- COOLING                                                              
-  TODAY            0                                0                 
-  MONTH TO DATE    4                                4                 
-  SINCE DEC 1      4                                4                 
-  SINCE JAN 1   2418                              546                 
-................................................................
-
-
-WIND (MPH)                                                            
-  HIGHEST WIND SPEED    22   HIGHEST WIND DIRECTION     S (180)       
-  HIGHEST GUST SPEED    32   HIGHEST GUST DIRECTION     S (190)       
-  AVERAGE WIND SPEED     8.9                                        
 
 
 RELATIVE HUMIDITY (PERCENT)
