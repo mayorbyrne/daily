@@ -16,7 +16,7 @@ The nightly job takes the first unchecked item. Reorder, add, or delete freely.
 - [x] Carbon monoxide: detectors, symptoms, what to do (`home/carbon-monoxide`)
 - [x] Prepare for a multi-day power outage (`home/power-outage`)
 - [x] Tornado safety and a home shelter plan (`home/tornado-safety`)
-- [ ] Flush and maintain a tank water heater
+- [x] Flush and maintain a tank water heater (`home/water-heater-flush`)
 
 ## Car
 - [ ] Jump-start a car safely

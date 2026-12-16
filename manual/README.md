@@ -16,6 +16,7 @@ Practical how-to pages, one added per day. Grouped by section; newest last withi
 - [Clean gutters and check downspouts](home/gutters-downspouts.md)
 - [Caulk a tub or shower properly](home/caulk-tub-shower.md)
 - [Tornado safety and a home shelter plan](home/tornado-safety.md)
+- [Flush and maintain a tank water heater](home/water-heater-flush.md)
 
 ## Car
 
