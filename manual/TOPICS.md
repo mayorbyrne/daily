@@ -19,7 +19,7 @@ The nightly job takes the first unchecked item. Reorder, add, or delete freely.
 - [x] Flush and maintain a tank water heater (`home/water-heater-flush`)
 
 ## Car
-- [ ] Jump-start a car safely
+- [x] Jump-start a car safely (`car/jump-start`)
 - [ ] Change a flat tire
 - [ ] Check and top off fluids (oil, coolant, washer, brake)
 - [ ] Read tire sidewall codes and set correct pressure
