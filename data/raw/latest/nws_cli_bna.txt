@@ -1,3 +1,286 @@
+https://api.weather.gov/products/10a8b745-6938-47ae-9aeb-a71d2f4b2c8e
+issuanceTime: 2026-12-18T07:12:00+00:00
+
+
+000
+CDUS44 KOHX 180712
+CLIBNA
+
+CLIMATE REPORT 
+NATIONAL WEATHER SERVICE NASHVILLE, TN
+112 AM CST FRI DEC 18 2026
+
+...................................
+
+...THE NASHVILLE CLIMATE SUMMARY FOR DECEMBER 17 2026...
+
+CLIMATE NORMAL PERIOD: 1991 TO 2020
+CLIMATE RECORD PERIOD: 1871 TO 2026
+
+
+WEATHER ITEM   OBSERVED TIME   RECORD YEAR NORMAL DEPARTURE           
+                VALUE   (LST)  VALUE       VALUE  FROM               
+                                                  NORMAL           
+................................................................
+TEMPERATURE (F)                                                          
+ YESTERDAY                                                           
+  MAXIMUM         54   1:48 PM  75    1924  52      2                 
+  MINIMUM         34   1:49 AM   9    1972  33      1                 
+  AVERAGE         44                        42      2              
+
+PRECIPITATION (IN)                                                    
+  YESTERDAY        0.08          2.72 1915   0.14  -0.06              
+  MONTH TO DATE    4.06                      2.62   1.44              
+  SINCE JAN 1     38.87                     48.70  -9.83              
+
+SNOWFALL (IN)                                                              
+  YESTERDAY        0.0           2.3  1930                            
+  MONTH TO DATE    T                                                  
+  SINCE DEC 1      T                                                  
+  SINCE JUL 1      0.3                                                
+
+DEGREE DAYS                                                           
+ HEATING                                                              
+  YESTERDAY       21                               -2                 
+  MONTH TO DATE  273                              -85                 
+  SINCE DEC 1    273                              -85                 
+  SINCE JUL 1    725                             -259                 
+
+ COOLING                                                              
+  YESTERDAY        0                                0                 
+  MONTH TO DATE    4                                4                 
+  SINCE DEC 1      4                                4                 
+  SINCE JAN 1   2418                              546                 
+................................................................
+
+
+WIND (MPH)                                                            
+  HIGHEST WIND SPEED    16   HIGHEST WIND DIRECTION    NW (330)       
+  HIGHEST GUST SPEED    26   HIGHEST GUST DIRECTION    NW (320)       
+  AVERAGE WIND SPEED     9.7                                        
+
+
+RELATIVE HUMIDITY (PERCENT)
+ HIGHEST    86                                                        
+ LOWEST     50                                                        
+
+..........................................................
+
+
+THE NASHVILLE CLIMATE NORMALS FOR TODAY
+                         NORMAL    RECORD    YEAR                     
+ MAXIMUM TEMPERATURE (F)   52        73      2021                      
+ MINIMUM TEMPERATURE (F)   33         4      1884                      
+
+
+SUNRISE AND SUNSET                                                    
+DECEMBER 18 2026......SUNRISE   6:52 AM CST   SUNSET   4:35 PM CST     
+DECEMBER 19 2026......SUNRISE   6:53 AM CST   SUNSET   4:35 PM CST     
+
+
+-  INDICATES NEGATIVE NUMBERS.
+R  INDICATES RECORD WAS SET OR TIED.
+MM INDICATES DATA IS MISSING.
+T  INDICATES TRACE AMOUNT.
+
+
+
+
+$$
+
+
+==========
+
+https://api.weather.gov/products/4e97ae80-9f32-4cf4-b0a2-112ce0149d22
+issuanceTime: 2026-12-18T00:31:00+00:00
+
+
+000
+CDUS44 KOHX 180031
+CLIBNA
+
+CLIMATE REPORT 
+NATIONAL WEATHER SERVICE NASHVILLE, TN
+631 PM CST THU DEC 17 2026
+
+...................................
+
+...THE NASHVILLE CLIMATE SUMMARY FOR DECEMBER 17 2026...
+VALID TODAY AS OF 0600 PM LOCAL TIME.
+
+CLIMATE NORMAL PERIOD: 1991 TO 2020
+CLIMATE RECORD PERIOD: 1871 TO 2026
+
+
+WEATHER ITEM   OBSERVED TIME   RECORD YEAR NORMAL DEPARTURE           
+                VALUE   (LST)  VALUE       VALUE  FROM               
+                                                  NORMAL           
+................................................................
+TEMPERATURE (F)                                                          
+ TODAY                                                               
+  MAXIMUM         54   1:48 PM  75    1924  52      2                 
+  MINIMUM         34   1:49 AM   9    1972  33      1                 
+  AVERAGE         44                        42      2              
+
+PRECIPITATION (IN)                                                    
+  TODAY            0.08          2.72 1915   0.14  -0.06              
+  MONTH TO DATE    4.06                      2.62   1.44              
+  SINCE JAN 1     38.87                     48.70  -9.83              
+
+SNOWFALL (IN)                                                              
+  TODAY            0.0           2.3  1930                            
+  MONTH TO DATE    T                                                  
+  SINCE DEC 1      T                                                  
+  SINCE JUL 1      0.3                                                
+
+DEGREE DAYS                                                           
+ HEATING                                                              
+  TODAY           21                               -2                 
+  MONTH TO DATE  273                              -85                 
+  SINCE DEC 1    273                              -85                 
+  SINCE JUL 1    725                             -259                 
+
+ COOLING                                                              
+  TODAY            0                                0                 
+  MONTH TO DATE    4                                4                 
+  SINCE DEC 1      4                                4                 
+  SINCE JAN 1   2418                              546                 
+................................................................
+
+
+WIND (MPH)                                                            
+  HIGHEST WIND SPEED    16   HIGHEST WIND DIRECTION     W (290)       
+  HIGHEST GUST SPEED    24   HIGHEST GUST DIRECTION     W (250)       
+  AVERAGE WIND SPEED     9.3                                        
+
+
+RELATIVE HUMIDITY (PERCENT)
+ HIGHEST    86                                                        
+ LOWEST     50                                                        
+ AVERAGE    68                                                        
+
+..........................................................
+
+
+THE NASHVILLE CLIMATE NORMALS FOR TOMORROW
+                         NORMAL    RECORD    YEAR                     
+ MAXIMUM TEMPERATURE (F)   52        73      2021                      
+ MINIMUM TEMPERATURE (F)   33         4      1884                      
+
+
+SUNRISE AND SUNSET                                                    
+DECEMBER 17 2026......SUNRISE   6:52 AM CST   SUNSET   4:34 PM CST     
+DECEMBER 18 2026......SUNRISE   6:52 AM CST   SUNSET   4:35 PM CST     
+
+
+-  INDICATES NEGATIVE NUMBERS.
+R  INDICATES RECORD WAS SET OR TIED.
+MM INDICATES DATA IS MISSING.
+T  INDICATES TRACE AMOUNT.
+
+
+
+
+$$
+
+
+==========
+
+https://api.weather.gov/products/57667c0a-c624-49d4-8004-608750b928d0
+issuanceTime: 2026-12-17T21:14:00+00:00
+
+
+000
+CDUS44 KOHX 172114
+CLIBNA
+
+CLIMATE REPORT 
+NATIONAL WEATHER SERVICE NASHVILLE, TN
+314 PM CST THU DEC 17 2026
+
+...................................
+
+...THE NASHVILLE CLIMATE SUMMARY FOR DECEMBER 17 2026...
+VALID TODAY AS OF 0300 PM LOCAL TIME.
+
+CLIMATE NORMAL PERIOD: 1991 TO 2020
+CLIMATE RECORD PERIOD: 1871 TO 2026
+
+
+WEATHER ITEM   OBSERVED TIME   RECORD YEAR NORMAL DEPARTURE           
+                VALUE   (LST)  VALUE       VALUE  FROM               
+                                                  NORMAL           
+................................................................
+TEMPERATURE (F)                                                          
+ TODAY                                                               
+  MAXIMUM         54   1:48 PM  75    1924  52      2                 
+  MINIMUM         34   1:49 AM   9    1972  33      1                 
+  AVERAGE         44                        42      2              
+
+PRECIPITATION (IN)                                                    
+  TODAY            0.08          2.72 1915   0.14  -0.06              
+  MONTH TO DATE    4.06                      2.62   1.44              
+  SINCE JAN 1     38.87                     48.70  -9.83              
+
+SNOWFALL (IN)                                                              
+  TODAY            0.0           2.3  1930                            
+  MONTH TO DATE    T                                                  
+  SINCE DEC 1      T                                                  
+  SINCE JUL 1      0.3                                                
+
+DEGREE DAYS                                                           
+ HEATING                                                              
+  TODAY           21                               -2                 
+  MONTH TO DATE  273                              -85                 
+  SINCE DEC 1    273                              -85                 
+  SINCE JUL 1    725                             -259                 
+
+ COOLING                                                              
+  TODAY            0                                0                 
+  MONTH TO DATE    4                                4                 
+  SINCE DEC 1      4                                4                 
+  SINCE JAN 1   2418                              546                 
+................................................................
+
+
+WIND (MPH)                                                            
+  HIGHEST WIND SPEED    16   HIGHEST WIND DIRECTION     S (170)       
+  HIGHEST GUST SPEED    24   HIGHEST GUST DIRECTION     W (250)       
+  AVERAGE WIND SPEED     9.1                                        
+
+
+RELATIVE HUMIDITY (PERCENT)
+ HIGHEST    86                                                        
+ LOWEST     50                                                        
+ AVERAGE    68                                                        
+
+..........................................................
+
+
+THE NASHVILLE CLIMATE NORMALS FOR TOMORROW
+                         NORMAL    RECORD    YEAR                     
+ MAXIMUM TEMPERATURE (F)   52        73      2021                      
+ MINIMUM TEMPERATURE (F)   33         4      1884                      
+
+
+SUNRISE AND SUNSET                                                    
+DECEMBER 17 2026......SUNRISE   6:52 AM CST   SUNSET   4:34 PM CST     
+DECEMBER 18 2026......SUNRISE   6:52 AM CST   SUNSET   4:35 PM CST     
+
+
+-  INDICATES NEGATIVE NUMBERS.
+R  INDICATES RECORD WAS SET OR TIED.
+MM INDICATES DATA IS MISSING.
+T  INDICATES TRACE AMOUNT.
+
+
+
+
+$$
+
+
+==========
+
 https://api.weather.gov/products/19ed43b8-7f79-48d0-84e2-05ea4b1049c0
 issuanceTime: 2026-12-17T06:26:00+00:00
 
@@ -834,292 +1117,6 @@ THE NASHVILLE CLIMATE NORMALS FOR TODAY
 SUNRISE AND SUNSET                                                    
 DECEMBER 14 2026......SUNRISE   6:50 AM CST   SUNSET   4:33 PM CST     
 DECEMBER 15 2026......SUNRISE   6:50 AM CST   SUNSET   4:34 PM CST     
-
-
--  INDICATES NEGATIVE NUMBERS.
-R  INDICATES RECORD WAS SET OR TIED.
-MM INDICATES DATA IS MISSING.
-T  INDICATES TRACE AMOUNT.
-
-
-
-
-$$
-
-
-==========
-
-https://api.weather.gov/products/71524a1c-4a15-4ea8-ac31-4588c2623c74
-issuanceTime: 2026-12-14T00:44:00+00:00
-
-
-000
-CDUS44 KOHX 140044
-CLIBNA
-
-CLIMATE REPORT 
-NATIONAL WEATHER SERVICE NASHVILLE, TN
-644 PM CST SUN DEC 13 2026
-
-...................................
-
-...THE NASHVILLE CLIMATE SUMMARY FOR DECEMBER 13 2026...
-VALID TODAY AS OF 0600 PM LOCAL TIME.
-
-CLIMATE NORMAL PERIOD: 1991 TO 2020
-CLIMATE RECORD PERIOD: 1871 TO 2026
-
-
-WEATHER ITEM   OBSERVED TIME   RECORD YEAR NORMAL DEPARTURE           
-                VALUE   (LST)  VALUE       VALUE  FROM               
-                                                  NORMAL           
-................................................................
-TEMPERATURE (F)                                                          
- TODAY                                                               
-  MAXIMUM         56   9:13 AM  76    2015  53      3                 
-  MINIMUM         48   1:58 AM  -7    1962  34     14                 
-  AVERAGE         52                        43      9              
-
-PRECIPITATION (IN)                                                    
-  TODAY            0.11          2.03 1892   0.16  -0.05              
-  MONTH TO DATE    3.66                      2.03   1.63              
-  SINCE JAN 1     38.47                     48.11  -9.64              
-
-SNOWFALL (IN)                                                              
-  TODAY            0.0           3.8  1914                            
-  MONTH TO DATE    0.0                                                
-  SINCE DEC 1      0.0                                                
-  SINCE JUL 1      0.3                                                
-
-DEGREE DAYS                                                           
- HEATING                                                              
-  TODAY           13                               -9                 
-  MONTH TO DATE  182                              -87                 
-  SINCE DEC 1    182                              -87                 
-  SINCE JUL 1    634                             -261                 
-
- COOLING                                                              
-  TODAY            0                                0                 
-  MONTH TO DATE    4                                4                 
-  SINCE DEC 1      4                                4                 
-  SINCE JAN 1   2418                              546                 
-................................................................
-
-
-WIND (MPH)                                                            
-  HIGHEST WIND SPEED    18   HIGHEST WIND DIRECTION     S (180)       
-  HIGHEST GUST SPEED    30   HIGHEST GUST DIRECTION     S (170)       
-  AVERAGE WIND SPEED     7.7                                        
-
-
-RELATIVE HUMIDITY (PERCENT)
- HIGHEST    86                                                        
- LOWEST     46                                                        
- AVERAGE    66                                                        
-
-..........................................................
-
-
-THE NASHVILLE CLIMATE NORMALS FOR TOMORROW
-                         NORMAL    RECORD    YEAR                     
- MAXIMUM TEMPERATURE (F)   52        76      1984                      
- MINIMUM TEMPERATURE (F)   34         5      1901                      
-                                             1917                     
-
-
-SUNRISE AND SUNSET                                                    
-DECEMBER 13 2026......SUNRISE   6:49 AM CST   SUNSET   4:33 PM CST     
-DECEMBER 14 2026......SUNRISE   6:50 AM CST   SUNSET   4:33 PM CST     
-
-
--  INDICATES NEGATIVE NUMBERS.
-R  INDICATES RECORD WAS SET OR TIED.
-MM INDICATES DATA IS MISSING.
-T  INDICATES TRACE AMOUNT.
-
-
-
-
-$$
-
-
-==========
-
-https://api.weather.gov/products/a68cb6c3-4a1d-4636-9946-0bb07ce66afb
-issuanceTime: 2026-12-13T21:21:00+00:00
-
-
-000
-CDUS44 KOHX 132121
-CLIBNA
-
-CLIMATE REPORT 
-NATIONAL WEATHER SERVICE NASHVILLE, TN
-321 PM CST SUN DEC 13 2026
-
-...................................
-
-...THE NASHVILLE CLIMATE SUMMARY FOR DECEMBER 13 2026...
-VALID TODAY AS OF 0300 PM LOCAL TIME.
-
-CLIMATE NORMAL PERIOD: 1991 TO 2020
-CLIMATE RECORD PERIOD: 1871 TO 2026
-
-
-WEATHER ITEM   OBSERVED TIME   RECORD YEAR NORMAL DEPARTURE           
-                VALUE   (LST)  VALUE       VALUE  FROM               
-                                                  NORMAL           
-................................................................
-TEMPERATURE (F)                                                          
- TODAY                                                               
-  MAXIMUM         56   9:13 AM  76    2015  53      3                 
-  MINIMUM         48   1:58 AM  -7    1962  34     14                 
-  AVERAGE         52                        43      9              
-
-PRECIPITATION (IN)                                                    
-  TODAY            0.11          2.03 1892   0.16  -0.05              
-  MONTH TO DATE    3.66                      2.03   1.63              
-  SINCE JAN 1     38.47                     48.11  -9.64              
-
-SNOWFALL (IN)                                                              
-  TODAY            0.0           3.8  1914                            
-  MONTH TO DATE    0.0                                                
-  SINCE DEC 1      0.0                                                
-  SINCE JUL 1      0.3                                                
-
-DEGREE DAYS                                                           
- HEATING                                                              
-  TODAY           13                               -9                 
-  MONTH TO DATE  182                              -87                 
-  SINCE DEC 1    182                              -87                 
-  SINCE JUL 1    634                             -261                 
-
- COOLING                                                              
-  TODAY            0                                0                 
-  MONTH TO DATE    4                                4                 
-  SINCE DEC 1      4                                4                 
-  SINCE JAN 1   2418                              546                 
-................................................................
-
-
-WIND (MPH)                                                            
-  HIGHEST WIND SPEED    18   HIGHEST WIND DIRECTION     S (180)       
-  HIGHEST GUST SPEED    30   HIGHEST GUST DIRECTION     S (170)       
-  AVERAGE WIND SPEED     8.0                                        
-
-
-RELATIVE HUMIDITY (PERCENT)
- HIGHEST    86                                                        
- LOWEST     46                                                        
- AVERAGE    66                                                        
-
-..........................................................
-
-
-THE NASHVILLE CLIMATE NORMALS FOR TOMORROW
-                         NORMAL    RECORD    YEAR                     
- MAXIMUM TEMPERATURE (F)   52        76      1984                      
- MINIMUM TEMPERATURE (F)   34         5      1901                      
-                                             1917                     
-
-
-SUNRISE AND SUNSET                                                    
-DECEMBER 13 2026......SUNRISE   6:49 AM CST   SUNSET   4:33 PM CST     
-DECEMBER 14 2026......SUNRISE   6:50 AM CST   SUNSET   4:33 PM CST     
-
-
--  INDICATES NEGATIVE NUMBERS.
-R  INDICATES RECORD WAS SET OR TIED.
-MM INDICATES DATA IS MISSING.
-T  INDICATES TRACE AMOUNT.
-
-
-
-
-$$
-
-
-==========
-
-https://api.weather.gov/products/e8eb20a2-71ac-44d5-8179-f2cda16339a6
-issuanceTime: 2026-12-13T06:19:00+00:00
-
-
-000
-CDUS44 KOHX 130619
-CLIBNA
-
-CLIMATE REPORT 
-NATIONAL WEATHER SERVICE NASHVILLE, TN
-1219 AM CST SUN DEC 13 2026
-
-...................................
-
-...THE NASHVILLE CLIMATE SUMMARY FOR DECEMBER 12 2026...
-
-CLIMATE NORMAL PERIOD: 1991 TO 2020
-CLIMATE RECORD PERIOD: 1871 TO 2026
-
-
-WEATHER ITEM   OBSERVED TIME   RECORD YEAR NORMAL DEPARTURE           
-                VALUE   (LST)  VALUE       VALUE  FROM               
-                                                  NORMAL           
-................................................................
-TEMPERATURE (F)                                                          
- YESTERDAY                                                           
-  MAXIMUM         60   3:25 PM  70    1873  53      7                 
-                                      2015                           
-  MINIMUM         35   7:12 AM  -4    1962  34      1                 
-  AVERAGE         48                        43      5              
-
-PRECIPITATION (IN)                                                    
-  YESTERDAY        0.02          2.41 1949   0.15  -0.13              
-  MONTH TO DATE    3.55                      1.87   1.68              
-  SINCE JAN 1     38.36                     47.95  -9.59              
-
-SNOWFALL (IN)                                                              
-  YESTERDAY        0.0           2.6  2010                            
-  MONTH TO DATE    0.0                                                
-  SINCE DEC 1      0.0                                                
-  SINCE JUL 1      0.3                                                
-
-DEGREE DAYS                                                           
- HEATING                                                              
-  YESTERDAY       17                               -5                 
-  MONTH TO DATE  169                              -78                 
-  SINCE DEC 1    169                              -78                 
-  SINCE JUL 1    621                             -252                 
-
- COOLING                                                              
-  YESTERDAY        0                                0                 
-  MONTH TO DATE    4                                4                 
-  SINCE DEC 1      4                                4                 
-  SINCE JAN 1   2418                              546                 
-................................................................
-
-
-WIND (MPH)                                                            
-  HIGHEST WIND SPEED    22   HIGHEST WIND DIRECTION     S (180)       
-  HIGHEST GUST SPEED    38   HIGHEST GUST DIRECTION     S (170)       
-  AVERAGE WIND SPEED    10.5                                        
-
-
-RELATIVE HUMIDITY (PERCENT)
- HIGHEST    73                                                        
- LOWEST     23                                                        
-
-..........................................................
-
-
-THE NASHVILLE CLIMATE NORMALS FOR TODAY
-                         NORMAL    RECORD    YEAR                     
- MAXIMUM TEMPERATURE (F)   53        76      2015                      
- MINIMUM TEMPERATURE (F)   34        -7      1962                      
-
-
-SUNRISE AND SUNSET                                                    
-DECEMBER 13 2026......SUNRISE   6:49 AM CST   SUNSET   4:33 PM CST     
-DECEMBER 14 2026......SUNRISE   6:50 AM CST   SUNSET   4:33 PM CST     
 
 
 -  INDICATES NEGATIVE NUMBERS.
