@@ -24,7 +24,7 @@ The nightly job takes the first unchecked item. Reorder, add, or delete freely.
 - [ ] Check and top off fluids (oil, coolant, washer, brake)
 - [ ] Read tire sidewall codes and set correct pressure
 - [ ] What dashboard warning lights mean and how urgent they are
-- [ ] Winter car emergency kit
+- [x] Winter car emergency kit (`car/winter-emergency-kit`)
 
 ## Food
 - [ ] Safe food temperatures and the danger zone
