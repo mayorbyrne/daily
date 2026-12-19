@@ -40,7 +40,7 @@ The nightly job takes the first unchecked item. Reorder, add, or delete freely.
 - [ ] Choking: adults, children, infants
 - [ ] Burns: degrees and first aid
 - [ ] Stop serious bleeding (pressure, packing, tourniquet)
-- [ ] Hypothermia and frostbite: signs and response
+- [x] Hypothermia and frostbite: signs and response (`first-aid/hypothermia-frostbite`)
 - [ ] Heat exhaustion vs heat stroke
 - [ ] Build a home first-aid kit
 - [ ] Stroke signs (BE FAST) and what to do

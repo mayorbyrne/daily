@@ -25,6 +25,7 @@ Practical how-to pages, one added per day. Grouped by section; newest last withi
 ## Food
 
 ## First aid & health
+- [Hypothermia and frostbite: signs and response](first-aid/hypothermia-frostbite.md)
 
 ## Money & paperwork
 
