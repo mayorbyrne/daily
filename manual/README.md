@@ -21,6 +21,7 @@ Practical how-to pages, one added per day. Grouped by section; newest last withi
 ## Car
 - [Jump-start a car safely](car/jump-start.md)
 - [Winter car emergency kit](car/winter-emergency-kit.md)
+- [Change a flat tire](car/flat-tire.md)
 
 ## Food
 
