@@ -1,39 +1,39 @@
 {
-  "fetched_at_utc": "2026-12-19T20:13:49+00:00",
+  "fetched_at_utc": "2026-12-20T08:04:41+00:00",
   "fred": {
     "SP500": {
       "ok": false,
-      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500&cosd=2026-10-20",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500&cosd=2026-10-21",
       "error": "<HTTPError 403: 'Forbidden'>"
     },
     "CBBTCUSD": {
       "ok": false,
-      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CBBTCUSD&cosd=2026-10-20",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CBBTCUSD&cosd=2026-10-21",
       "error": "<HTTPError 403: 'Forbidden'>"
     },
     "DEXUSEU": {
       "ok": false,
-      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXUSEU&cosd=2026-10-20",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXUSEU&cosd=2026-10-21",
       "error": "<HTTPError 403: 'Forbidden'>"
     },
     "MORTGAGE30US": {
       "ok": false,
-      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=MORTGAGE30US&cosd=2026-10-20",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=MORTGAGE30US&cosd=2026-10-21",
       "error": "<HTTPError 403: 'Forbidden'>"
     },
     "MORTGAGE15US": {
       "ok": false,
-      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=MORTGAGE15US&cosd=2026-10-20",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=MORTGAGE15US&cosd=2026-10-21",
       "error": "<HTTPError 403: 'Forbidden'>"
     },
     "GASREGW": {
       "ok": false,
-      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=GASREGW&cosd=2026-10-20",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=GASREGW&cosd=2026-10-21",
       "error": "<HTTPError 403: 'Forbidden'>"
     },
     "GASDESW": {
       "ok": false,
-      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=GASDESW&cosd=2026-10-20",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=GASDESW&cosd=2026-10-21",
       "error": "<HTTPError 403: 'Forbidden'>"
     }
   },
@@ -131,6 +131,18 @@
     "url": "https://api.weather.gov/products/types/CLI/locations/BNA",
     "products": [
       {
+        "issuanceTime": "2026-12-20T07:03:00+00:00",
+        "summary_for": "DECEMBER 19 2026"
+      },
+      {
+        "issuanceTime": "2026-12-20T00:23:00+00:00",
+        "summary_for": "DECEMBER 19 2026"
+      },
+      {
+        "issuanceTime": "2026-12-19T21:26:00+00:00",
+        "summary_for": "DECEMBER 19 2026"
+      },
+      {
         "issuanceTime": "2026-12-19T07:09:00+00:00",
         "summary_for": "DECEMBER 18 2026"
       },
@@ -165,18 +177,6 @@
       {
         "issuanceTime": "2026-12-16T06:23:00+00:00",
         "summary_for": "DECEMBER 15 2026"
-      },
-      {
-        "issuanceTime": "2026-12-16T00:26:00+00:00",
-        "summary_for": "DECEMBER 15 2026"
-      },
-      {
-        "issuanceTime": "2026-12-15T21:19:00+00:00",
-        "summary_for": "DECEMBER 15 2026"
-      },
-      {
-        "issuanceTime": "2026-12-15T06:26:00+00:00",
-        "summary_for": "DECEMBER 14 2026"
       }
     ],
     "note": "full text in data/raw/latest/nws_cli_bna.txt"
@@ -186,26 +186,17 @@
     "url": "https://api.weather.gov/gridpoints/OHX/56,63/forecast",
     "point": "36.3048,-86.62",
     "relative_location": "Hendersonville, TN",
-    "updateTime": "2026-12-19T18:31:26+00:00",
-    "generatedAt": "2026-12-19T20:14:51+00:00",
+    "updateTime": "2026-12-20T06:31:22+00:00",
+    "generatedAt": "2026-12-20T07:17:54+00:00",
     "periods": [
       {
-        "name": "This Afternoon",
-        "startTime": "2026-12-19T14:00:00-06:00",
-        "isDaytime": true,
-        "temperature": 48,
-        "temperatureUnit": "F",
-        "shortForecast": "Sunny",
-        "detailedForecast": "Sunny. High near 48, with temperatures falling to around 43 in the afternoon. Southwest wind 0 to 5 mph."
-      },
-      {
-        "name": "Tonight",
-        "startTime": "2026-12-19T18:00:00-06:00",
+        "name": "Overnight",
+        "startTime": "2026-12-20T01:00:00-06:00",
         "isDaytime": false,
         "temperature": 30,
         "temperatureUnit": "F",
-        "shortForecast": "Clear",
-        "detailedForecast": "Clear, with a low around 30. South wind 0 to 5 mph."
+        "shortForecast": "Mostly Clear",
+        "detailedForecast": "Mostly clear, with a low around 30. South wind 0 to 5 mph."
       },
       {
         "name": "Sunday",
@@ -220,10 +211,19 @@
         "name": "Sunday Night",
         "startTime": "2026-12-20T18:00:00-06:00",
         "isDaytime": false,
-        "temperature": 35,
+        "temperature": 34,
         "temperatureUnit": "F",
         "shortForecast": "Clear",
-        "detailedForecast": "Clear, with a low around 35. South southwest wind 0 to 10 mph."
+        "detailedForecast": "Clear, with a low around 34. South southwest wind 5 to 10 mph."
+      },
+      {
+        "name": "Monday",
+        "startTime": "2026-12-21T06:00:00-06:00",
+        "isDaytime": true,
+        "temperature": 59,
+        "temperatureUnit": "F",
+        "shortForecast": "Sunny",
+        "detailedForecast": "Sunny, with a high near 59. South wind 0 to 5 mph."
       }
     ],
     "alerts": []
