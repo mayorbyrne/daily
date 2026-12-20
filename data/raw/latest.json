@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-20T08:04:41+00:00",
+  "fetched_at_utc": "2026-12-20T20:33:56+00:00",
   "fred": {
     "SP500": {
       "ok": false,
@@ -186,44 +186,44 @@
     "url": "https://api.weather.gov/gridpoints/OHX/56,63/forecast",
     "point": "36.3048,-86.62",
     "relative_location": "Hendersonville, TN",
-    "updateTime": "2026-12-20T06:31:22+00:00",
-    "generatedAt": "2026-12-20T07:17:54+00:00",
+    "updateTime": "2026-12-20T18:31:19+00:00",
+    "generatedAt": "2026-12-20T20:35:03+00:00",
     "periods": [
       {
-        "name": "Overnight",
-        "startTime": "2026-12-20T01:00:00-06:00",
-        "isDaytime": false,
-        "temperature": 30,
-        "temperatureUnit": "F",
-        "shortForecast": "Mostly Clear",
-        "detailedForecast": "Mostly clear, with a low around 30. South wind 0 to 5 mph."
-      },
-      {
-        "name": "Sunday",
-        "startTime": "2026-12-20T06:00:00-06:00",
+        "name": "This Afternoon",
+        "startTime": "2026-12-20T14:00:00-06:00",
         "isDaytime": true,
-        "temperature": 56,
+        "temperature": 58,
         "temperatureUnit": "F",
         "shortForecast": "Sunny",
-        "detailedForecast": "Sunny. High near 56, with temperatures falling to around 51 in the afternoon. South southwest wind 5 to 10 mph, with gusts as high as 20 mph."
+        "detailedForecast": "Sunny. High near 58, with temperatures falling to around 52 in the afternoon. South southwest wind around 10 mph."
       },
       {
-        "name": "Sunday Night",
+        "name": "Tonight",
         "startTime": "2026-12-20T18:00:00-06:00",
         "isDaytime": false,
-        "temperature": 34,
+        "temperature": 35,
         "temperatureUnit": "F",
         "shortForecast": "Clear",
-        "detailedForecast": "Clear, with a low around 34. South southwest wind 5 to 10 mph."
+        "detailedForecast": "Clear, with a low around 35. South southwest wind 5 to 10 mph."
       },
       {
         "name": "Monday",
         "startTime": "2026-12-21T06:00:00-06:00",
         "isDaytime": true,
-        "temperature": 59,
+        "temperature": 60,
         "temperatureUnit": "F",
         "shortForecast": "Sunny",
-        "detailedForecast": "Sunny, with a high near 59. South wind 0 to 5 mph."
+        "detailedForecast": "Sunny. High near 60, with temperatures falling to around 54 in the afternoon. South wind 0 to 5 mph."
+      },
+      {
+        "name": "Monday Night",
+        "startTime": "2026-12-21T18:00:00-06:00",
+        "isDaytime": false,
+        "temperature": 40,
+        "temperatureUnit": "F",
+        "shortForecast": "Clear",
+        "detailedForecast": "Clear, with a low around 40. South wind around 5 mph."
       }
     ],
     "alerts": []
@@ -232,7 +232,7 @@
     "ok": true,
     "url": "https://gasprices.aaa.com/?state=TN",
     "http": 200,
-    "price_as_of": "12/19/26",
+    "price_as_of": "12/20/26",
     "note": "page text in data/raw/latest/aaa_tn.txt"
   },
   "eia_gas": {
