@@ -1,19 +1,15 @@
 {
-  "fetched_at_utc": "2026-12-22T08:50:48+00:00",
+  "fetched_at_utc": "2026-12-22T21:55:11+00:00",
   "fred": {
     "SP500": {
       "ok": true,
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500&cosd=2026-10-23",
       "http": 200,
       "latest": {
-        "date": "2026-12-18",
-        "value": "7301.33"
+        "date": "2026-12-21",
+        "value": "7349.16"
       },
       "recent": [
-        {
-          "date": "2026-12-07",
-          "value": "7222.54"
-        },
         {
           "date": "2026-12-08",
           "value": "7257.08"
@@ -49,6 +45,10 @@
         {
           "date": "2026-12-18",
           "value": "7301.33"
+        },
+        {
+          "date": "2026-12-21",
+          "value": "7349.16"
         }
       ]
     },
@@ -245,8 +245,8 @@
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=GASREGW&cosd=2026-10-23",
       "http": 200,
       "latest": {
-        "date": "2026-12-14",
-        "value": "3.393"
+        "date": "2026-12-21",
+        "value": "3.324"
       },
       "recent": [
         {
@@ -280,6 +280,10 @@
         {
           "date": "2026-12-14",
           "value": "3.393"
+        },
+        {
+          "date": "2026-12-21",
+          "value": "3.324"
         }
       ]
     },
@@ -288,8 +292,8 @@
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=GASDESW&cosd=2026-10-23",
       "http": 200,
       "latest": {
-        "date": "2026-12-14",
-        "value": "5.015"
+        "date": "2026-12-21",
+        "value": "4.786"
       },
       "recent": [
         {
@@ -323,6 +327,10 @@
         {
           "date": "2026-12-14",
           "value": "5.015"
+        },
+        {
+          "date": "2026-12-21",
+          "value": "4.786"
         }
       ]
     }
@@ -421,6 +429,10 @@
     "url": "https://api.weather.gov/products/types/CLI/locations/BNA",
     "products": [
       {
+        "issuanceTime": "2026-12-22T21:17:00+00:00",
+        "summary_for": "DECEMBER 22 2026"
+      },
+      {
         "issuanceTime": "2026-12-22T07:00:00+00:00",
         "summary_for": "DECEMBER 21 2026"
       },
@@ -463,10 +475,6 @@
       {
         "issuanceTime": "2026-12-19T00:20:00+00:00",
         "summary_for": "DECEMBER 18 2026"
-      },
-      {
-        "issuanceTime": "2026-12-18T21:07:00+00:00",
-        "summary_for": "DECEMBER 18 2026"
       }
     ],
     "note": "full text in data/raw/latest/nws_cli_bna.txt"
@@ -476,35 +484,26 @@
     "url": "https://api.weather.gov/gridpoints/OHX/56,63/forecast",
     "point": "36.3048,-86.62",
     "relative_location": "Hendersonville, TN",
-    "updateTime": "2026-12-22T08:11:32+00:00",
-    "generatedAt": "2026-12-22T08:29:53+00:00",
+    "updateTime": "2026-12-22T18:31:36+00:00",
+    "generatedAt": "2026-12-22T20:24:37+00:00",
     "periods": [
       {
-        "name": "Overnight",
-        "startTime": "2026-12-22T02:00:00-06:00",
-        "isDaytime": false,
-        "temperature": 39,
-        "temperatureUnit": "F",
-        "shortForecast": "Clear",
-        "detailedForecast": "Clear, with a low around 39. Southeast wind around 5 mph."
-      },
-      {
-        "name": "Tuesday",
-        "startTime": "2026-12-22T06:00:00-06:00",
+        "name": "This Afternoon",
+        "startTime": "2026-12-22T14:00:00-06:00",
         "isDaytime": true,
         "temperature": 64,
         "temperatureUnit": "F",
-        "shortForecast": "Sunny",
-        "detailedForecast": "Sunny. High near 64, with temperatures falling to around 59 in the afternoon. South southeast wind 5 to 10 mph, with gusts as high as 25 mph."
+        "shortForecast": "Mostly Sunny",
+        "detailedForecast": "Mostly sunny. High near 64, with temperatures falling to around 60 in the afternoon. South southeast wind around 10 mph, with gusts as high as 25 mph."
       },
       {
-        "name": "Tuesday Night",
+        "name": "Tonight",
         "startTime": "2026-12-22T18:00:00-06:00",
         "isDaytime": false,
-        "temperature": 53,
+        "temperature": 54,
         "temperatureUnit": "F",
         "shortForecast": "Rain Showers",
-        "detailedForecast": "Rain showers after 7pm. Mostly cloudy. Low around 53, with temperatures rising to around 57 overnight. South southeast wind 10 to 15 mph, with gusts as high as 30 mph. Chance of precipitation is 100%. New rainfall amounts between a tenth and quarter of an inch possible."
+        "detailedForecast": "Rain showers. Mostly cloudy. Low around 54, with temperatures rising to around 59 overnight. South southeast wind 15 to 20 mph, with gusts as high as 35 mph. Chance of precipitation is 100%. New rainfall amounts between a quarter and half of an inch possible."
       },
       {
         "name": "Wednesday",
@@ -512,11 +511,25 @@
         "isDaytime": true,
         "temperature": 68,
         "temperatureUnit": "F",
-        "shortForecast": "Showers And Thunderstorms",
-        "detailedForecast": "A chance of rain showers before 3pm, then showers and thunderstorms. Mostly cloudy, with a high near 68. South wind around 15 mph, with gusts as high as 30 mph. Chance of precipitation is 100%."
+        "shortForecast": "Rain Showers",
+        "detailedForecast": "Rain showers before 3pm, then showers and thunderstorms. Cloudy, with a high near 68. South wind 15 to 20 mph, with gusts as high as 30 mph. Chance of precipitation is 90%. New rainfall amounts between a quarter and half of an inch possible."
+      },
+      {
+        "name": "Wednesday Night",
+        "startTime": "2026-12-23T18:00:00-06:00",
+        "isDaytime": false,
+        "temperature": 28,
+        "temperatureUnit": "F",
+        "shortForecast": "Chance Rain Showers then Mostly Cloudy",
+        "detailedForecast": "A chance of rain showers before 9pm. Mostly cloudy, with a low around 28. West southwest wind 15 to 20 mph, with gusts as high as 30 mph. Chance of precipitation is 40%."
       }
     ],
-    "alerts": []
+    "alerts": [
+      {
+        "event": "Wind Advisory",
+        "headline": "Wind Advisory issued December 22 at 9:53AM CST until December 24 at 12:00AM CST by NWS Nashville TN"
+      }
+    ]
   },
   "aaa_tn": {
     "ok": true,
@@ -560,8 +573,7 @@
     "url": "https://newsroom.acg.aaa.com/tn-gas-prices-fall-six-cents-12-21/",
     "found_via": "https://newsroom.acg.aaa.com/feed/",
     "other_links": [
-      "https://newsroom.acg.aaa.com/tn-gas-prices-fall-seven-cents-12-14/",
-      "https://newsroom.acg.aaa.com/tn-gas-prices-hold-steady-12-7/"
+      "https://newsroom.acg.aaa.com/tn-gas-prices-fall-seven-cents-12-14/"
     ],
     "date_text": null,
     "tried": [
@@ -578,7 +590,7 @@
       {
         "url": "https://newsroom.acg.aaa.com/feed/",
         "http": 200,
-        "links_found": 3
+        "links_found": 2
       }
     ],
     "note": "release text in data/raw/latest/aaa_newsroom_tn.txt"
