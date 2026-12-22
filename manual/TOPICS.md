@@ -22,7 +22,7 @@ The nightly job takes the first unchecked item. Reorder, add, or delete freely.
 - [x] Jump-start a car safely (`car/jump-start`)
 - [x] Change a flat tire (`car/flat-tire`)
 - [x] Check and top off fluids (oil, coolant, washer, brake) (`car/check-fluids`)
-- [ ] Read tire sidewall codes and set correct pressure
+- [x] Read tire sidewall codes and set correct pressure (`car/tire-sidewall-pressure`)
 - [ ] What dashboard warning lights mean and how urgent they are
 - [x] Winter car emergency kit (`car/winter-emergency-kit`)
 

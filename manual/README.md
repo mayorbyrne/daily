@@ -23,6 +23,7 @@ Practical how-to pages, one added per day. Grouped by section; newest last withi
 - [Winter car emergency kit](car/winter-emergency-kit.md)
 - [Change a flat tire](car/flat-tire.md)
 - [Check and top off fluids (oil, coolant, brake, washer)](car/check-fluids.md)
+- [Read tire sidewall codes and set correct pressure](car/tire-sidewall-pressure.md)
 
 ## Food
 

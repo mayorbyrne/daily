@@ -212,3 +212,21 @@ captured_on,as_of,category,item,value,unit,region,source_url,notes
 2026-12-20,2026-12-20,gas,regular_tn_avg,3.0252,usd_per_gal,TN,https://gasprices.aaa.com/?state=TN,"AAA page ""Price as of 12/20/26""; saved page text via GitHub Actions fetch 2026-12-20T20:33Z"
 2026-12-20,2026-12-20,gas,regular_nashville,3.0575,usd_per_gal,Nashville_metro,https://gasprices.aaa.com/?state=TN,"AAA page ""Price as of 12/20/26""; saved page text via GitHub Actions fetch 2026-12-20T20:33Z (Nashville metro table)"
 2026-12-20,2026-12-20,gas,diesel_nashville,4.8250,usd_per_gal,Nashville_metro,https://gasprices.aaa.com/?state=TN,"AAA page ""Price as of 12/20/26""; saved page text via GitHub Actions fetch 2026-12-20T20:33Z (Nashville metro table)"
+2026-12-21,2026-12-18,market,sp500_close,7301.33,index_pts,US,https://fred.stlouisfed.org/series/SP500,FRED fredgraph.csv via GitHub Actions fetch 2026-12-21T23:32Z
+2026-12-21,2026-12-18,market,btc_usd,47045.29,usd,US,https://fred.stlouisfed.org/series/CBBTCUSD,Coinbase daily; FRED fredgraph.csv via GitHub Actions fetch 2026-12-21T23:32Z
+2026-12-21,2026-12-19,market,btc_usd,46402.85,usd,US,https://fred.stlouisfed.org/series/CBBTCUSD,Coinbase daily; FRED fredgraph.csv via GitHub Actions fetch 2026-12-21T23:32Z
+2026-12-21,2026-12-20,market,btc_usd,45782.76,usd,US,https://fred.stlouisfed.org/series/CBBTCUSD,Coinbase daily; FRED fredgraph.csv via GitHub Actions fetch 2026-12-21T23:32Z
+2026-12-21,2026-12-14,market,usd_per_eur,1.0742,usd_per_eur,US,https://fred.stlouisfed.org/series/DEXUSEU,FRED fredgraph.csv via GitHub Actions fetch 2026-12-21T23:32Z
+2026-12-21,2026-12-15,market,usd_per_eur,1.0762,usd_per_eur,US,https://fred.stlouisfed.org/series/DEXUSEU,FRED fredgraph.csv via GitHub Actions fetch 2026-12-21T23:32Z
+2026-12-21,2026-12-16,market,usd_per_eur,1.0674,usd_per_eur,US,https://fred.stlouisfed.org/series/DEXUSEU,FRED fredgraph.csv via GitHub Actions fetch 2026-12-21T23:32Z
+2026-12-21,2026-12-17,market,usd_per_eur,1.0713,usd_per_eur,US,https://fred.stlouisfed.org/series/DEXUSEU,FRED fredgraph.csv via GitHub Actions fetch 2026-12-21T23:32Z
+2026-12-21,2026-12-18,market,usd_per_eur,1.0693,usd_per_eur,US,https://fred.stlouisfed.org/series/DEXUSEU,FRED fredgraph.csv via GitHub Actions fetch 2026-12-21T23:32Z
+2026-12-21,2026-12-20,weather,obs_high,57,degF,Nashville_BNA,https://api.weather.gov/products/a0aa3585-2ac3-4a52-b3f7-941e98346c30,CLI issued 101 AM CST Dec 21 (final); via GitHub Actions fetch 2026-12-21T23:32Z
+2026-12-21,2026-12-20,weather,obs_low,29,degF,Nashville_BNA,https://api.weather.gov/products/a0aa3585-2ac3-4a52-b3f7-941e98346c30,CLI issued 101 AM CST Dec 21 (final); via GitHub Actions fetch 2026-12-21T23:32Z
+2026-12-21,2026-12-20,weather,obs_precip_in,0.00,in,Nashville_BNA,https://api.weather.gov/products/a0aa3585-2ac3-4a52-b3f7-941e98346c30,CLI issued 101 AM CST Dec 21 (final); via GitHub Actions fetch 2026-12-21T23:32Z; snowfall 0.0
+2026-12-21,2026-12-21,weather,fcst_tonight_low,39,degF,Hendersonville_TN,"https://api.weather.gov/gridpoints/OHX/56,63/forecast","NWS API forecast updated 2026-12-21T18:31:23+00:00: Mostly clear, low around 39; SSE wind around 5 mph. via GitHub Actions fetch 2026-12-21T23:32Z"
+2026-12-21,2026-12-22,weather,fcst_next_high,64,degF,Hendersonville_TN,"https://api.weather.gov/gridpoints/OHX/56,63/forecast","Sunny, high near 64, falling to around 60 in the afternoon; SSE wind 5-10 mph, gusts to 25 mph. Tuesday night rain showers after 9pm (100%), low around 54."
+2026-12-21,2026-12-21,gas,regular_us_avg,3.3403,usd_per_gal,US,https://gasprices.aaa.com/?state=TN,"AAA page ""Price as of 12/21/26""; saved page text via GitHub Actions fetch 2026-12-21T23:32Z"
+2026-12-21,2026-12-21,gas,regular_tn_avg,3.0168,usd_per_gal,TN,https://gasprices.aaa.com/?state=TN,"AAA page ""Price as of 12/21/26""; saved page text via GitHub Actions fetch 2026-12-21T23:32Z"
+2026-12-21,2026-12-21,gas,regular_nashville,3.0508,usd_per_gal,Nashville_metro,https://gasprices.aaa.com/?state=TN,"AAA page ""Price as of 12/21/26""; saved page text via GitHub Actions fetch 2026-12-21T23:32Z (Nashville metro table)"
+2026-12-21,2026-12-21,gas,diesel_nashville,4.7940,usd_per_gal,Nashville_metro,https://gasprices.aaa.com/?state=TN,"AAA page ""Price as of 12/21/26""; saved page text via GitHub Actions fetch 2026-12-21T23:32Z (Nashville metro table)"
