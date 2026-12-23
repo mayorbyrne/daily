@@ -24,6 +24,7 @@ Practical how-to pages, one added per day. Grouped by section; newest last withi
 - [Change a flat tire](car/flat-tire.md)
 - [Check and top off fluids (oil, coolant, brake, washer)](car/check-fluids.md)
 - [Read tire sidewall codes and set correct pressure](car/tire-sidewall-pressure.md)
+- [What dashboard warning lights mean and how urgent they are](car/dashboard-warning-lights.md)
 
 ## Food
 
