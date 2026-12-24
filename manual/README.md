@@ -27,6 +27,7 @@ Practical how-to pages, one added per day. Grouped by section; newest last withi
 - [What dashboard warning lights mean and how urgent they are](car/dashboard-warning-lights.md)
 
 ## Food
+- [Safe food temperatures and the danger zone](food/safe-food-temperatures.md)
 
 ## First aid & health
 - [Hypothermia and frostbite: signs and response](first-aid/hypothermia-frostbite.md)
