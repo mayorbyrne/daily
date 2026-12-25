@@ -28,6 +28,7 @@ Practical how-to pages, one added per day. Grouped by section; newest last withi
 
 ## Food
 - [Safe food temperatures and the danger zone](food/safe-food-temperatures.md)
+- [How long food lasts in the fridge and freezer](food/fridge-freezer-storage-times.md)
 
 ## First aid & health
 - [Hypothermia and frostbite: signs and response](first-aid/hypothermia-frostbite.md)

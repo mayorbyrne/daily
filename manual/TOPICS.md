@@ -28,7 +28,7 @@ The nightly job takes the first unchecked item. Reorder, add, or delete freely.
 
 ## Food
 - [x] Safe food temperatures and the danger zone (`food/safe-food-temperatures`)
-- [ ] How long food lasts in the fridge and freezer
+- [x] How long food lasts in the fridge and freezer (`food/fridge-freezer-storage-times`)
 - [ ] Food safety during and after a power outage
 - [ ] Season and maintain cast iron
 - [ ] Basic bread from flour, water, salt, yeast
