@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-25T08:57:56+00:00",
+  "fetched_at_utc": "2026-12-25T21:55:49+00:00",
   "fred": {
     "SP500": {
       "ok": true,
@@ -437,6 +437,10 @@
     "url": "https://api.weather.gov/products/types/CLI/locations/BNA",
     "products": [
       {
+        "issuanceTime": "2026-12-25T21:45:00+00:00",
+        "summary_for": "DECEMBER 25 2026"
+      },
+      {
         "issuanceTime": "2026-12-25T06:40:00+00:00",
         "summary_for": "DECEMBER 24 2026"
       },
@@ -479,10 +483,6 @@
       {
         "issuanceTime": "2026-12-22T00:20:00+00:00",
         "summary_for": "DECEMBER 21 2026"
-      },
-      {
-        "issuanceTime": "2026-12-21T21:04:00+00:00",
-        "summary_for": "DECEMBER 21 2026"
       }
     ],
     "note": "full text in data/raw/latest/nws_cli_bna.txt"
@@ -492,35 +492,26 @@
     "url": "https://api.weather.gov/gridpoints/OHX/56,63/forecast",
     "point": "36.3048,-86.62",
     "relative_location": "Hendersonville, TN",
-    "updateTime": "2026-12-25T06:31:21+00:00",
-    "generatedAt": "2026-12-25T08:58:02+00:00",
+    "updateTime": "2026-12-25T18:51:50+00:00",
+    "generatedAt": "2026-12-25T21:55:55+00:00",
     "periods": [
       {
-        "name": "Overnight",
-        "startTime": "2026-12-25T02:00:00-06:00",
-        "isDaytime": false,
-        "temperature": 25,
-        "temperatureUnit": "F",
-        "shortForecast": "Partly Cloudy",
-        "detailedForecast": "Partly cloudy, with a low around 25. West southwest wind 5 to 10 mph."
-      },
-      {
         "name": "Christmas Day",
-        "startTime": "2026-12-25T06:00:00-06:00",
+        "startTime": "2026-12-25T15:00:00-06:00",
         "isDaytime": true,
         "temperature": 44,
         "temperatureUnit": "F",
         "shortForecast": "Sunny",
-        "detailedForecast": "Sunny, with a high near 44. Southwest wind 5 to 10 mph."
+        "detailedForecast": "Sunny, with a high near 44. South southwest wind 5 to 10 mph."
       },
       {
-        "name": "Friday Night",
+        "name": "Tonight",
         "startTime": "2026-12-25T18:00:00-06:00",
         "isDaytime": false,
-        "temperature": 28,
+        "temperature": 29,
         "temperatureUnit": "F",
-        "shortForecast": "Partly Cloudy",
-        "detailedForecast": "Partly cloudy, with a low around 28. South wind around 5 mph."
+        "shortForecast": "Mostly Clear",
+        "detailedForecast": "Mostly clear, with a low around 29. South wind around 5 mph."
       },
       {
         "name": "Saturday",
@@ -529,7 +520,16 @@
         "temperature": 53,
         "temperatureUnit": "F",
         "shortForecast": "Partly Sunny",
-        "detailedForecast": "Partly sunny, with a high near 53. South wind 5 to 15 mph, with gusts as high as 25 mph."
+        "detailedForecast": "Partly sunny. High near 53, with temperatures falling to around 49 in the afternoon. South wind 5 to 10 mph, with gusts as high as 25 mph."
+      },
+      {
+        "name": "Saturday Night",
+        "startTime": "2026-12-26T18:00:00-06:00",
+        "isDaytime": false,
+        "temperature": 36,
+        "temperatureUnit": "F",
+        "shortForecast": "Mostly Cloudy then Rain Showers",
+        "detailedForecast": "Rain showers after midnight. Mostly cloudy, with a low around 36. South wind around 10 mph. Chance of precipitation is 100%."
       }
     ],
     "alerts": []
