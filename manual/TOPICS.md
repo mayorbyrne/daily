@@ -29,7 +29,7 @@ The nightly job takes the first unchecked item. Reorder, add, or delete freely.
 ## Food
 - [x] Safe food temperatures and the danger zone (`food/safe-food-temperatures`)
 - [x] How long food lasts in the fridge and freezer (`food/fridge-freezer-storage-times`)
-- [ ] Food safety during and after a power outage
+- [x] Food safety during and after a power outage (`food/power-outage-food-safety`)
 - [ ] Season and maintain cast iron
 - [ ] Basic bread from flour, water, salt, yeast
 - [ ] Water-bath canning basics (high-acid foods only)
