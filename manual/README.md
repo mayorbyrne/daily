@@ -30,6 +30,7 @@ Practical how-to pages, one added per day. Grouped by section; newest last withi
 - [Safe food temperatures and the danger zone](food/safe-food-temperatures.md)
 - [How long food lasts in the fridge and freezer](food/fridge-freezer-storage-times.md)
 - [Food safety during and after a power outage](food/power-outage-food-safety.md)
+- [Season and maintain cast iron](food/cast-iron.md)
 
 ## First aid & health
 - [Hypothermia and frostbite: signs and response](first-aid/hypothermia-frostbite.md)
