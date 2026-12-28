@@ -1,9 +1,9 @@
 {
-  "fetched_at_utc": "2026-12-27T21:25:30+00:00",
+  "fetched_at_utc": "2026-12-28T09:45:32+00:00",
   "fred": {
     "SP500": {
       "ok": true,
-      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500&cosd=2026-10-28",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500&cosd=2026-10-29",
       "http": 200,
       "latest": {
         "date": "2026-12-23",
@@ -54,17 +54,13 @@
     },
     "CBBTCUSD": {
       "ok": true,
-      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CBBTCUSD&cosd=2026-10-28",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CBBTCUSD&cosd=2026-10-29",
       "http": 200,
       "latest": {
-        "date": "2026-12-26",
-        "value": "49206.20"
+        "date": "2026-12-27",
+        "value": "49226.34"
       },
       "recent": [
-        {
-          "date": "2026-12-17",
-          "value": "45696.65"
-        },
         {
           "date": "2026-12-18",
           "value": "47045.29"
@@ -99,13 +95,17 @@
         },
         {
           "date": "2026-12-26",
-          "value": "49206.20"
+          "value": "49249.08"
+        },
+        {
+          "date": "2026-12-27",
+          "value": "49226.34"
         }
       ]
     },
     "DEXUSEU": {
       "ok": true,
-      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXUSEU&cosd=2026-10-28",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXUSEU&cosd=2026-10-29",
       "http": 200,
       "latest": {
         "date": "2026-12-18",
@@ -156,7 +156,7 @@
     },
     "MORTGAGE30US": {
       "ok": true,
-      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=MORTGAGE30US&cosd=2026-10-28",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=MORTGAGE30US&cosd=2026-10-29",
       "http": 200,
       "latest": {
         "date": "2026-12-24",
@@ -203,7 +203,7 @@
     },
     "MORTGAGE15US": {
       "ok": true,
-      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=MORTGAGE15US&cosd=2026-10-28",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=MORTGAGE15US&cosd=2026-10-29",
       "http": 200,
       "latest": {
         "date": "2026-12-24",
@@ -250,7 +250,7 @@
     },
     "GASREGW": {
       "ok": true,
-      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=GASREGW&cosd=2026-10-28",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=GASREGW&cosd=2026-10-29",
       "http": 200,
       "latest": {
         "date": "2026-12-21",
@@ -293,7 +293,7 @@
     },
     "GASDESW": {
       "ok": true,
-      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=GASDESW&cosd=2026-10-28",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=GASDESW&cosd=2026-10-29",
       "http": 200,
       "latest": {
         "date": "2026-12-21",
@@ -429,6 +429,14 @@
     "url": "https://api.weather.gov/products/types/CLI/locations/BNA",
     "products": [
       {
+        "issuanceTime": "2026-12-28T06:42:00+00:00",
+        "summary_for": "DECEMBER 27 2026"
+      },
+      {
+        "issuanceTime": "2026-12-28T00:31:00+00:00",
+        "summary_for": "DECEMBER 27 2026"
+      },
+      {
         "issuanceTime": "2026-12-27T21:04:00+00:00",
         "summary_for": "DECEMBER 27 2026"
       },
@@ -467,14 +475,6 @@
       {
         "issuanceTime": "2026-12-24T21:24:00+00:00",
         "summary_for": "DECEMBER 24 2026"
-      },
-      {
-        "issuanceTime": "2026-12-24T07:08:00+00:00",
-        "summary_for": "DECEMBER 23 2026"
-      },
-      {
-        "issuanceTime": "2026-12-24T00:32:00+00:00",
-        "summary_for": "DECEMBER 23 2026"
       }
     ],
     "note": "full text in data/raw/latest/nws_cli_bna.txt"
@@ -484,26 +484,17 @@
     "url": "https://api.weather.gov/gridpoints/OHX/56,63/forecast",
     "point": "36.3048,-86.62",
     "relative_location": "Hendersonville, TN",
-    "updateTime": "2026-12-27T20:21:08+00:00",
-    "generatedAt": "2026-12-27T21:25:35+00:00",
+    "updateTime": "2026-12-28T08:20:59+00:00",
+    "generatedAt": "2026-12-28T09:45:36+00:00",
     "periods": [
       {
-        "name": "This Afternoon",
-        "startTime": "2026-12-27T15:00:00-06:00",
-        "isDaytime": true,
-        "temperature": 44,
-        "temperatureUnit": "F",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy, with a high near 44. North northwest wind 5 to 10 mph."
-      },
-      {
-        "name": "Tonight",
-        "startTime": "2026-12-27T18:00:00-06:00",
+        "name": "Overnight",
+        "startTime": "2026-12-28T03:00:00-06:00",
         "isDaytime": false,
-        "temperature": 35,
+        "temperature": 37,
         "temperatureUnit": "F",
         "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy, with a low around 35. North northwest wind around 5 mph."
+        "detailedForecast": "Mostly cloudy, with a low around 37. North wind around 5 mph."
       },
       {
         "name": "Monday",
@@ -511,8 +502,8 @@
         "isDaytime": true,
         "temperature": 45,
         "temperatureUnit": "F",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy, with a high near 45. North wind 0 to 5 mph."
+        "shortForecast": "Cloudy",
+        "detailedForecast": "Cloudy, with a high near 45. North wind 0 to 5 mph."
       },
       {
         "name": "Monday Night",
@@ -520,8 +511,17 @@
         "isDaytime": false,
         "temperature": 33,
         "temperatureUnit": "F",
-        "shortForecast": "Patchy Fog",
-        "detailedForecast": "Patchy fog after 11pm. Mostly cloudy, with a low around 33. North northwest wind around 0 mph."
+        "shortForecast": "Cloudy then Patchy Fog",
+        "detailedForecast": "Patchy fog after 1am. Cloudy, with a low around 33. North northwest wind around 0 mph."
+      },
+      {
+        "name": "Tuesday",
+        "startTime": "2026-12-29T06:00:00-06:00",
+        "isDaytime": true,
+        "temperature": 47,
+        "temperatureUnit": "F",
+        "shortForecast": "Patchy Fog then Partly Sunny",
+        "detailedForecast": "Patchy fog and a slight chance of rain showers before noon. Partly sunny, with a high near 47. West northwest wind 0 to 10 mph. Chance of precipitation is 20%."
       }
     ],
     "alerts": []
@@ -530,7 +530,7 @@
     "ok": true,
     "url": "https://gasprices.aaa.com/?state=TN",
     "http": 200,
-    "price_as_of": "12/27/26",
+    "price_as_of": "12/28/26",
     "note": "page text in data/raw/latest/aaa_tn.txt"
   },
   "eia_gas": {
