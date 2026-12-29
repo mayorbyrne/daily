@@ -32,7 +32,7 @@ The nightly job takes the first unchecked item. Reorder, add, or delete freely.
 - [x] Food safety during and after a power outage (`food/power-outage-food-safety`)
 - [x] Season and maintain cast iron (`food/cast-iron`)
 - [x] Basic bread from flour, water, salt, yeast (`food/basic-bread`)
-- [ ] Water-bath canning basics (high-acid foods only)
+- [x] Water-bath canning basics (high-acid foods only) (`food/water-bath-canning`)
 - [ ] Cook dried beans and rice without a recipe
 
 ## First aid & health
