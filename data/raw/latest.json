@@ -1,19 +1,15 @@
 {
-  "fetched_at_utc": "2026-12-29T09:29:37+00:00",
+  "fetched_at_utc": "2026-12-29T22:41:09+00:00",
   "fred": {
     "SP500": {
       "ok": true,
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500&cosd=2026-10-30",
       "http": 200,
       "latest": {
-        "date": "2026-12-24",
-        "value": "7430.93"
+        "date": "2026-12-28",
+        "value": "7418.97"
       },
       "recent": [
-        {
-          "date": "2026-12-11",
-          "value": "7066.17"
-        },
         {
           "date": "2026-12-14",
           "value": "6984.58"
@@ -49,6 +45,10 @@
         {
           "date": "2026-12-24",
           "value": "7430.93"
+        },
+        {
+          "date": "2026-12-28",
+          "value": "7418.97"
         }
       ]
     },
@@ -245,8 +245,8 @@
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=GASREGW&cosd=2026-10-30",
       "http": 200,
       "latest": {
-        "date": "2026-12-21",
-        "value": "3.324"
+        "date": "2026-12-28",
+        "value": "3.318"
       },
       "recent": [
         {
@@ -280,6 +280,10 @@
         {
           "date": "2026-12-21",
           "value": "3.324"
+        },
+        {
+          "date": "2026-12-28",
+          "value": "3.318"
         }
       ]
     },
@@ -288,8 +292,8 @@
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=GASDESW&cosd=2026-10-30",
       "http": 200,
       "latest": {
-        "date": "2026-12-21",
-        "value": "4.786"
+        "date": "2026-12-28",
+        "value": "4.708"
       },
       "recent": [
         {
@@ -323,6 +327,10 @@
         {
           "date": "2026-12-21",
           "value": "4.786"
+        },
+        {
+          "date": "2026-12-28",
+          "value": "4.708"
         }
       ]
     }
@@ -421,6 +429,10 @@
     "url": "https://api.weather.gov/products/types/CLI/locations/BNA",
     "products": [
       {
+        "issuanceTime": "2026-12-29T21:16:00+00:00",
+        "summary_for": "DECEMBER 29 2026"
+      },
+      {
         "issuanceTime": "2026-12-29T06:26:00+00:00",
         "summary_for": "DECEMBER 28 2026"
       },
@@ -463,10 +475,6 @@
       {
         "issuanceTime": "2026-12-26T00:39:00+00:00",
         "summary_for": "DECEMBER 25 2026"
-      },
-      {
-        "issuanceTime": "2026-12-25T21:45:00+00:00",
-        "summary_for": "DECEMBER 25 2026"
       }
     ],
     "note": "full text in data/raw/latest/nws_cli_bna.txt"
@@ -476,35 +484,26 @@
     "url": "https://api.weather.gov/gridpoints/OHX/56,63/forecast",
     "point": "36.3048,-86.62",
     "relative_location": "Hendersonville, TN",
-    "updateTime": "2026-12-29T06:31:17+00:00",
-    "generatedAt": "2026-12-29T09:29:44+00:00",
+    "updateTime": "2026-12-29T20:26:09+00:00",
+    "generatedAt": "2026-12-29T22:41:17+00:00",
     "periods": [
       {
-        "name": "Overnight",
-        "startTime": "2026-12-29T03:00:00-06:00",
-        "isDaytime": false,
-        "temperature": 32,
-        "temperatureUnit": "F",
-        "shortForecast": "Patchy Fog",
-        "detailedForecast": "Patchy fog after 4am. Cloudy, with a low around 32. West northwest wind around 0 mph."
-      },
-      {
-        "name": "Tuesday",
-        "startTime": "2026-12-29T06:00:00-06:00",
+        "name": "This Afternoon",
+        "startTime": "2026-12-29T16:00:00-06:00",
         "isDaytime": true,
         "temperature": 47,
         "temperatureUnit": "F",
-        "shortForecast": "Slight Chance Rain Showers then Mostly Cloudy",
-        "detailedForecast": "A slight chance of rain showers between 8am and 9am. Mostly cloudy, with a high near 47. Northwest wind 0 to 10 mph. Chance of precipitation is 20%."
+        "shortForecast": "Sunny",
+        "detailedForecast": "Sunny. High near 47, with temperatures falling to around 43 in the afternoon. Northwest wind around 5 mph."
       },
       {
-        "name": "Tuesday Night",
+        "name": "Tonight",
         "startTime": "2026-12-29T18:00:00-06:00",
         "isDaytime": false,
         "temperature": 25,
         "temperatureUnit": "F",
-        "shortForecast": "Partly Cloudy then Patchy Fog",
-        "detailedForecast": "Patchy fog after 4am. Partly cloudy, with a low around 25. North northwest wind 0 to 5 mph."
+        "shortForecast": "Mostly Clear then Patchy Fog",
+        "detailedForecast": "Patchy fog after 4am. Mostly clear, with a low around 25. North northwest wind 0 to 5 mph."
       },
       {
         "name": "Wednesday",
@@ -512,8 +511,17 @@
         "isDaytime": true,
         "temperature": 49,
         "temperatureUnit": "F",
-        "shortForecast": "Areas Of Fog then Mostly Sunny",
-        "detailedForecast": "Areas of fog before 9am. Mostly sunny, with a high near 49. North northwest wind around 0 mph."
+        "shortForecast": "Patchy Fog then Mostly Sunny",
+        "detailedForecast": "Patchy fog before 9am. Mostly sunny. High near 49, with temperatures falling to around 44 in the afternoon. North wind around 0 mph."
+      },
+      {
+        "name": "Wednesday Night",
+        "startTime": "2026-12-30T18:00:00-06:00",
+        "isDaytime": false,
+        "temperature": 24,
+        "temperatureUnit": "F",
+        "shortForecast": "Partly Cloudy then Patchy Fog",
+        "detailedForecast": "Patchy fog between 4am and 5am. Partly cloudy, with a low around 24. Wind around 0 mph."
       }
     ],
     "alerts": []
@@ -522,7 +530,7 @@
     "ok": true,
     "url": "https://gasprices.aaa.com/?state=TN",
     "http": 200,
-    "price_as_of": "12/28/26",
+    "price_as_of": "12/29/26",
     "note": "page text in data/raw/latest/aaa_tn.txt"
   },
   "eia_gas": {
