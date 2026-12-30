@@ -33,6 +33,7 @@ Practical how-to pages, one added per day. Grouped by section; newest last withi
 - [Season and maintain cast iron](food/cast-iron.md)
 - [Basic bread from flour, water, salt, yeast](food/basic-bread.md)
 - [Water-bath canning basics (high-acid foods only)](food/water-bath-canning.md)
+- [Cook dried beans and rice without a recipe](food/beans-and-rice.md)
 
 ## First aid & health
 - [Hypothermia and frostbite: signs and response](first-aid/hypothermia-frostbite.md)

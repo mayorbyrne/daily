@@ -33,7 +33,7 @@ The nightly job takes the first unchecked item. Reorder, add, or delete freely.
 - [x] Season and maintain cast iron (`food/cast-iron`)
 - [x] Basic bread from flour, water, salt, yeast (`food/basic-bread`)
 - [x] Water-bath canning basics (high-acid foods only) (`food/water-bath-canning`)
-- [ ] Cook dried beans and rice without a recipe
+- [x] Cook dried beans and rice without a recipe (`food/beans-and-rice`)
 
 ## First aid & health
 - [ ] Hands-only CPR and recognizing cardiac arrest
