@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-30T09:17:42+00:00",
+  "fetched_at_utc": "2026-12-30T22:45:27+00:00",
   "fred": {
     "SP500": {
       "ok": true,
@@ -429,6 +429,10 @@
     "url": "https://api.weather.gov/products/types/CLI/locations/BNA",
     "products": [
       {
+        "issuanceTime": "2026-12-30T21:17:00+00:00",
+        "summary_for": "DECEMBER 30 2026"
+      },
+      {
         "issuanceTime": "2026-12-30T06:20:00+00:00",
         "summary_for": "DECEMBER 29 2026"
       },
@@ -471,10 +475,6 @@
       {
         "issuanceTime": "2026-12-27T00:36:00+00:00",
         "summary_for": "DECEMBER 26 2026"
-      },
-      {
-        "issuanceTime": "2026-12-26T21:18:00+00:00",
-        "summary_for": "DECEMBER 26 2026"
       }
     ],
     "note": "full text in data/raw/latest/nws_cli_bna.txt"
@@ -484,44 +484,44 @@
     "url": "https://api.weather.gov/gridpoints/OHX/56,63/forecast",
     "point": "36.3048,-86.62",
     "relative_location": "Hendersonville, TN",
-    "updateTime": "2026-12-30T07:31:23+00:00",
-    "generatedAt": "2026-12-30T09:17:49+00:00",
+    "updateTime": "2026-12-30T18:31:22+00:00",
+    "generatedAt": "2026-12-30T22:45:35+00:00",
     "periods": [
       {
-        "name": "Overnight",
-        "startTime": "2026-12-30T03:00:00-06:00",
-        "isDaytime": false,
-        "temperature": 25,
-        "temperatureUnit": "F",
-        "shortForecast": "Patchy Freezing Fog",
-        "detailedForecast": "Patchy freezing fog. Cloudy, with a low around 25. Wind around 0 mph."
-      },
-      {
-        "name": "Wednesday",
-        "startTime": "2026-12-30T06:00:00-06:00",
+        "name": "This Afternoon",
+        "startTime": "2026-12-30T16:00:00-06:00",
         "isDaytime": true,
         "temperature": 49,
         "temperatureUnit": "F",
-        "shortForecast": "Patchy Freezing Fog then Partly Sunny",
-        "detailedForecast": "Patchy freezing fog before 8am. Partly sunny. High near 49, with temperatures falling to around 43 in the afternoon. North northwest wind around 0 mph."
+        "shortForecast": "Mostly Sunny",
+        "detailedForecast": "Mostly sunny. High near 49, with temperatures falling to around 42 in the afternoon. North wind around 0 mph."
       },
       {
-        "name": "Wednesday Night",
+        "name": "Tonight",
         "startTime": "2026-12-30T18:00:00-06:00",
         "isDaytime": false,
         "temperature": 23,
         "temperatureUnit": "F",
-        "shortForecast": "Partly Cloudy then Patchy Fog",
-        "detailedForecast": "Patchy fog after 5am. Partly cloudy, with a low around 23. Wind around 0 mph."
+        "shortForecast": "Mostly Clear",
+        "detailedForecast": "Mostly clear, with a low around 23. Wind around 0 mph."
       },
       {
         "name": "Thursday",
         "startTime": "2026-12-31T06:00:00-06:00",
         "isDaytime": true,
-        "temperature": 53,
+        "temperature": 51,
         "temperatureUnit": "F",
-        "shortForecast": "Areas Of Fog then Sunny",
-        "detailedForecast": "Areas of fog before 9am. Sunny, with a high near 53. Southeast wind 0 to 5 mph."
+        "shortForecast": "Sunny",
+        "detailedForecast": "Sunny. High near 51, with temperatures falling to around 46 in the afternoon. Southeast wind 0 to 5 mph."
+      },
+      {
+        "name": "Thursday Night",
+        "startTime": "2026-12-31T18:00:00-06:00",
+        "isDaytime": false,
+        "temperature": 31,
+        "temperatureUnit": "F",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "Mostly cloudy, with a low around 31. South wind 0 to 5 mph."
       }
     ],
     "alerts": []
