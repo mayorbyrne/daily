@@ -36,7 +36,7 @@ The nightly job takes the first unchecked item. Reorder, add, or delete freely.
 - [x] Cook dried beans and rice without a recipe (`food/beans-and-rice`)
 
 ## First aid & health
-- [ ] Hands-only CPR and recognizing cardiac arrest
+- [x] Hands-only CPR and recognizing cardiac arrest (`first-aid/hands-only-cpr`)
 - [ ] Choking: adults, children, infants
 - [ ] Burns: degrees and first aid
 - [ ] Stop serious bleeding (pressure, packing, tourniquet)
