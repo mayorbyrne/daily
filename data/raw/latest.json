@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-31T09:22:16+00:00",
+  "fetched_at_utc": "2026-12-31T22:38:04+00:00",
   "fred": {
     "SP500": {
       "ok": true,
@@ -159,8 +159,8 @@
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=MORTGAGE30US&cosd=2026-11-01",
       "http": 200,
       "latest": {
-        "date": "2026-12-24",
-        "value": "7.21"
+        "date": "2026-12-31",
+        "value": "7.25"
       },
       "recent": [
         {
@@ -194,6 +194,10 @@
         {
           "date": "2026-12-24",
           "value": "7.21"
+        },
+        {
+          "date": "2026-12-31",
+          "value": "7.25"
         }
       ]
     },
@@ -202,8 +206,8 @@
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=MORTGAGE15US&cosd=2026-11-01",
       "http": 200,
       "latest": {
-        "date": "2026-12-24",
-        "value": "6.59"
+        "date": "2026-12-31",
+        "value": "6.63"
       },
       "recent": [
         {
@@ -237,6 +241,10 @@
         {
           "date": "2026-12-24",
           "value": "6.59"
+        },
+        {
+          "date": "2026-12-31",
+          "value": "6.63"
         }
       ]
     },
@@ -429,6 +437,10 @@
     "url": "https://api.weather.gov/products/types/CLI/locations/BNA",
     "products": [
       {
+        "issuanceTime": "2026-12-31T21:03:00+00:00",
+        "summary_for": "DECEMBER 31 2026"
+      },
+      {
         "issuanceTime": "2026-12-31T06:27:00+00:00",
         "summary_for": "DECEMBER 30 2026"
       },
@@ -471,10 +483,6 @@
       {
         "issuanceTime": "2026-12-28T00:31:00+00:00",
         "summary_for": "DECEMBER 27 2026"
-      },
-      {
-        "issuanceTime": "2026-12-27T21:04:00+00:00",
-        "summary_for": "DECEMBER 27 2026"
       }
     ],
     "note": "full text in data/raw/latest/nws_cli_bna.txt"
@@ -484,44 +492,44 @@
     "url": "https://api.weather.gov/gridpoints/OHX/56,63/forecast",
     "point": "36.3048,-86.62",
     "relative_location": "Hendersonville, TN",
-    "updateTime": "2026-12-31T06:31:23+00:00",
-    "generatedAt": "2026-12-31T09:22:23+00:00",
+    "updateTime": "2026-12-31T18:31:26+00:00",
+    "generatedAt": "2026-12-31T22:38:11+00:00",
     "periods": [
       {
-        "name": "Overnight",
-        "startTime": "2026-12-31T03:00:00-06:00",
-        "isDaytime": false,
-        "temperature": 23,
-        "temperatureUnit": "F",
-        "shortForecast": "Patchy Fog",
-        "detailedForecast": "Patchy fog after 5am. Mostly clear, with a low around 23. Wind around 0 mph."
-      },
-      {
-        "name": "Thursday",
-        "startTime": "2026-12-31T06:00:00-06:00",
+        "name": "This Afternoon",
+        "startTime": "2026-12-31T16:00:00-06:00",
         "isDaytime": true,
         "temperature": 50,
         "temperatureUnit": "F",
-        "shortForecast": "Sunny",
-        "detailedForecast": "Sunny. High near 50, with temperatures falling to around 45 in the afternoon. Southeast wind 0 to 5 mph."
+        "shortForecast": "Mostly Sunny",
+        "detailedForecast": "Mostly sunny. High near 50, with temperatures falling to around 45 in the afternoon. Southeast wind around 0 mph."
       },
       {
-        "name": "Thursday Night",
+        "name": "Tonight",
         "startTime": "2026-12-31T18:00:00-06:00",
         "isDaytime": false,
-        "temperature": 30,
+        "temperature": 29,
         "temperatureUnit": "F",
         "shortForecast": "Partly Cloudy",
-        "detailedForecast": "Partly cloudy, with a low around 30. South southeast wind 0 to 5 mph."
+        "detailedForecast": "Partly cloudy, with a low around 29. Southeast wind around 0 mph."
       },
       {
         "name": "New Year's Day",
         "startTime": "2027-01-01T06:00:00-06:00",
         "isDaytime": true,
-        "temperature": 55,
+        "temperature": 56,
         "temperatureUnit": "F",
-        "shortForecast": "Partly Sunny",
-        "detailedForecast": "Partly sunny, with a high near 55. South wind around 5 mph."
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "Mostly cloudy, with a high near 56. South wind 0 to 5 mph."
+      },
+      {
+        "name": "Friday Night",
+        "startTime": "2027-01-01T18:00:00-06:00",
+        "isDaytime": false,
+        "temperature": 46,
+        "temperatureUnit": "F",
+        "shortForecast": "Chance Rain Showers",
+        "detailedForecast": "A chance of rain showers between 11pm and 2am, then a chance of rain showers and patchy fog between 2am and 4am, then areas of fog and a chance of rain showers. Cloudy, with a low around 46. South southwest wind 0 to 5 mph. Chance of precipitation is 40%."
       }
     ],
     "alerts": []
