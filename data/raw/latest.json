@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2027-01-01T09:43:44+00:00",
+  "fetched_at_utc": "2027-01-01T22:41:46+00:00",
   "fred": {
     "SP500": {
       "ok": true,
@@ -448,6 +448,10 @@
     "url": "https://api.weather.gov/products/types/CLI/locations/BNA",
     "products": [
       {
+        "issuanceTime": "2027-01-01T21:24:00+00:00",
+        "summary_for": "JANUARY 1 2027"
+      },
+      {
         "issuanceTime": "2027-01-01T06:33:00+00:00",
         "summary_for": "DECEMBER 31 2026"
       },
@@ -490,10 +494,6 @@
       {
         "issuanceTime": "2026-12-29T00:31:00+00:00",
         "summary_for": "DECEMBER 28 2026"
-      },
-      {
-        "issuanceTime": "2026-12-28T21:34:00+00:00",
-        "summary_for": "DECEMBER 28 2026"
       }
     ],
     "note": "full text in data/raw/latest/nws_cli_bna.txt"
@@ -503,35 +503,26 @@
     "url": "https://api.weather.gov/gridpoints/OHX/56,63/forecast",
     "point": "36.3048,-86.62",
     "relative_location": "Hendersonville, TN",
-    "updateTime": "2027-01-01T06:31:21+00:00",
-    "generatedAt": "2027-01-01T07:27:01+00:00",
+    "updateTime": "2027-01-01T20:56:28+00:00",
+    "generatedAt": "2027-01-01T22:41:52+00:00",
     "periods": [
       {
-        "name": "Overnight",
-        "startTime": "2027-01-01T01:00:00-06:00",
-        "isDaytime": false,
-        "temperature": 29,
-        "temperatureUnit": "F",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy, with a low around 29. Southeast wind around 0 mph."
-      },
-      {
         "name": "New Year's Day",
-        "startTime": "2027-01-01T06:00:00-06:00",
+        "startTime": "2027-01-01T16:00:00-06:00",
         "isDaytime": true,
         "temperature": 55,
         "temperatureUnit": "F",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy, with a high near 55. South southeast wind 0 to 5 mph."
+        "shortForecast": "Cloudy",
+        "detailedForecast": "Cloudy. High near 55, with temperatures falling to around 51 in the afternoon. South wind around 5 mph."
       },
       {
-        "name": "Friday Night",
+        "name": "Tonight",
         "startTime": "2027-01-01T18:00:00-06:00",
         "isDaytime": false,
-        "temperature": 43,
+        "temperature": 44,
         "temperatureUnit": "F",
-        "shortForecast": "Cloudy then Slight Chance Rain Showers",
-        "detailedForecast": "A slight chance of rain showers between midnight and 1am, then patchy fog and a slight chance of rain showers between 1am and 2am, then a chance of rain showers and patchy fog between 2am and 4am, then areas of fog and a chance of rain showers. Cloudy, with a low around 43. South southwest wind 0 to 5 mph. Chance of precipitation is 40%."
+        "shortForecast": "Chance Light Rain",
+        "detailedForecast": "A chance of rain before 5am, then patchy fog and a slight chance of drizzle. Cloudy, with a low around 44. South southeast wind 0 to 5 mph. Chance of precipitation is 30%. New rainfall amounts less than a tenth of an inch possible."
       },
       {
         "name": "Saturday",
@@ -539,8 +530,17 @@
         "isDaytime": true,
         "temperature": 57,
         "temperatureUnit": "F",
-        "shortForecast": "Areas Of Fog then Mostly Cloudy",
-        "detailedForecast": "Areas of fog before 10am. Mostly cloudy, with a high near 57. Northeast wind 0 to 5 mph."
+        "shortForecast": "Patchy Fog then Cloudy",
+        "detailedForecast": "Patchy fog and a slight chance of drizzle before 8am. Cloudy. High near 57, with temperatures falling to around 53 in the afternoon. Northeast wind 0 to 5 mph."
+      },
+      {
+        "name": "Saturday Night",
+        "startTime": "2027-01-02T18:00:00-06:00",
+        "isDaytime": false,
+        "temperature": 39,
+        "temperatureUnit": "F",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "Mostly cloudy, with a low around 39. East northeast wind around 5 mph."
       }
     ],
     "alerts": []
