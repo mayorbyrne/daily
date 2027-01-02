@@ -39,6 +39,7 @@ Practical how-to pages, one added per day. Grouped by section; newest last withi
 - [Hypothermia and frostbite: signs and response](first-aid/hypothermia-frostbite.md)
 - [Hands-only CPR and recognizing cardiac arrest](first-aid/hands-only-cpr.md)
 - [Choking: adults, children, infants](first-aid/choking.md)
+- [Burns: degrees and first aid](first-aid/burns.md)
 
 ## Money & paperwork
 

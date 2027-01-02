@@ -38,7 +38,7 @@ The nightly job takes the first unchecked item. Reorder, add, or delete freely.
 ## First aid & health
 - [x] Hands-only CPR and recognizing cardiac arrest (`first-aid/hands-only-cpr`)
 - [x] Choking: adults, children, infants (`first-aid/choking`)
-- [ ] Burns: degrees and first aid
+- [x] Burns: degrees and first aid (`first-aid/burns`)
 - [ ] Stop serious bleeding (pressure, packing, tourniquet)
 - [x] Hypothermia and frostbite: signs and response (`first-aid/hypothermia-frostbite`)
 - [ ] Heat exhaustion vs heat stroke
